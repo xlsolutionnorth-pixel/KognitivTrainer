@@ -1,0 +1,97 @@
+# Erweiterung 2 – Format: Stufe|Thema|Frage|richtige Antwort|falsch 1|falsch 2|falsch 3|Erklärung
+1|Chemie|Welches chemische Symbol hat Sauerstoff?|O|S|Sa|Ox|Sauerstoff heißt lateinisch „oxygenium“.
+1|Chemie|Welches chemische Symbol hat Kohlenstoff?|C|K|Ko|Ca|Von lateinisch „carbo“ = Kohle.
+1|Chemie|Welches Gas entsteht, wenn man Holz oder Kohle verbrennt?|Kohlendioxid|Sauerstoff|Wasserstoff|Helium|Beim Verbrennen verbindet sich Kohlenstoff mit Sauerstoff zu CO₂.
+1|Chemie|Womit füllt man Ballons, damit sie nach oben schweben?|Helium|Sauerstoff|Stickstoff|Kohlendioxid|Helium ist leichter als Luft und – anders als Wasserstoff – nicht brennbar.
+1|Chemie|Was passiert, wenn Eisen lange feucht an der Luft liegt?|Es rostet|Es schmilzt|Es wird zu Gold|Es löst sich auf wie Zucker|Rost ist Eisenoxid, entstanden aus Eisen, Sauerstoff und Wasser.
+1|Chemie|Welcher Stoff ist sauer?|Zitronensaft|Seifenlauge|Reines Wasser|Backpulverlösung|Zitronensaft hat einen pH-Wert von etwa 2; Seifenlauge ist basisch.
+1|Chemie|Welches Element ist ein Edelgas?|Helium|Sauerstoff|Stickstoff|Wasserstoff|Edelgase reagieren kaum mit anderen Stoffen: Helium, Neon, Argon, Krypton, Xenon, Radon.
+1|Chemie|Was löst sich gut in Wasser?|Zucker|Öl|Sand|Wachs|Öl und Wachs sind wasserabweisend (unpolar), Sand löst sich nicht.
+1|Chemie|Welches chemische Symbol hat Silber?|Ag|Si|S|Sr|Von lateinisch „argentum“. Si ist Silizium.
+1|Chemie|Welches Metall ist leichter: Aluminium oder Blei?|Aluminium|Blei|Beide gleich|Kommt auf die Form an|Aluminium hat eine Dichte von 2,7 g/cm³, Blei von 11,3 g/cm³.
+1|Chemie|Welcher Stoff ist ein Gemisch?|Luft|Sauerstoff|Gold|Wasserstoff|Luft ist ein Gemisch aus Stickstoff, Sauerstoff, Argon, CO₂ und weiteren Gasen.
+1|Chemie|Wie heißt das Gas, das beim Atmen ausgeatmet wird und Pflanzen nutzen?|Kohlendioxid|Stickstoff|Helium|Ozon|Wir atmen etwa 4 % CO₂ aus.
+1|Chemie|Welche Farbe bekommt Kupfer, wenn es lange an der Luft liegt (z. B. auf Dächern)?|Grün|Blau|Schwarz|Silber|Die grüne Schicht heißt Patina – so auch bei der Freiheitsstatue.
+1|Chemie|Wovon ist Kochsalz ein Beispiel?|Ein Salz|Ein Metall|Ein Gas|Eine Säure|Salze bestehen aus positiven und negativen Ionen, hier Na⁺ und Cl⁻.
+1|Chemie|Welches Element braucht ein Feuer zum Brennen aus der Luft?|Sauerstoff|Stickstoff|Kohlenstoff|Wasserstoff|Ohne Sauerstoff erlischt die Flamme – das nutzt man beim Löschen mit einer Decke.
+2|Chemie|Welches chemische Symbol hat Natrium?|Na|N|Nt|So|Von lateinisch „natrium“. N ist Stickstoff.
+2|Chemie|Welches chemische Symbol hat Blei?|Pb|Bl|B|Pl|Von lateinisch „plumbum“. B ist Bor.
+2|Chemie|Welches chemische Symbol hat Zinn?|Sn|Zn|Zi|Ti|Von lateinisch „stannum“. Zn ist Zink.
+2|Chemie|Wie viele Protonen hat ein Kohlenstoffatom?|6|12|4|8|Die Ordnungszahl gibt die Zahl der Protonen an.
+2|Chemie|Was ist die Formel von Kohlendioxid?|CO₂|CO|C₂O|CO₃|Ein Kohlenstoffatom und zwei Sauerstoffatome. CO ist das giftige Kohlenmonoxid.
+2|Chemie|Was ist die Formel von Methan?|CH₄|C₂H₆|CO₂|NH₃|Methan ist Hauptbestandteil von Erdgas. NH₃ ist Ammoniak.
+2|Chemie|Welcher pH-Wert ist basisch (alkalisch)?|10|3|7|5|Unter 7 sauer, 7 neutral, über 7 basisch.
+2|Chemie|Was entsteht, wenn eine Säure und eine Base reagieren?|Salz und Wasser|Nur Gas|Metall|Öl|Man nennt das Neutralisation.
+2|Chemie|Welches Gas bildet die Ozonschicht?|Ozon (O₃)|Sauerstoff (O₂)|Stickstoff (N₂)|Kohlendioxid (CO₂)|Ozon schützt die Erde vor einem großen Teil der UV-Strahlung.
+2|Chemie|Wie heißen Atome desselben Elements mit unterschiedlich vielen Neutronen?|Isotope|Ionen|Moleküle|Isomere|Beispiel: Kohlenstoff-12 und Kohlenstoff-14.
+2|Chemie|Was ist ein Ion?|Ein elektrisch geladenes Atom oder Molekül|Ein besonders großes Atom|Ein Atom ohne Elektronen|Ein Teilchen im Atomkern|Es entsteht durch Abgabe oder Aufnahme von Elektronen.
+2|Chemie|Welches ist das häufigste Element im Universum?|Wasserstoff|Helium|Sauerstoff|Kohlenstoff|Rund drei Viertel der normalen Materie im All ist Wasserstoff.
+2|Chemie|Welches ist das häufigste Element in der Erdkruste?|Sauerstoff|Silizium|Eisen|Aluminium|Sauerstoff macht fast die Hälfte der Masse der Erdkruste aus, gebunden in Gesteinen.
+2|Chemie|Welches Metall hat die chemische Formel „Cu“?|Kupfer|Cobalt|Cäsium|Curium|Von lateinisch „cuprum“, nach der Insel Zypern.
+2|Chemie|Was ist ein Katalysator?|Ein Stoff, der eine Reaktion beschleunigt, ohne verbraucht zu werden|Ein Stoff, der eine Reaktion stoppt|Ein Endprodukt einer Reaktion|Ein Messgerät|Auch Enzyme im Körper sind Katalysatoren.
+2|Chemie|Welches Gas riecht nach faulen Eiern?|Schwefelwasserstoff|Ammoniak|Methan|Chlor|Chemische Formel H₂S – schon in kleinen Mengen giftig.
+2|Chemie|Was ist Ethanol?|Trinkalkohol|Ein Edelgas|Ein Metall|Ein Zucker|Ethanol (C₂H₅OH) entsteht bei der Gärung von Zucker durch Hefe.
+2|Chemie|Welches Metall ist das häufigste in der Erdkruste?|Aluminium|Eisen|Kupfer|Gold|Aluminium macht rund 8 % der Erdkruste aus, kommt aber nur in Verbindungen vor.
+3|Chemie|Wie viele Teilchen sind in einem Mol enthalten?|Etwa 6,022 · 10²³|Etwa 1000|Etwa 3 · 10⁸|Etwa 1,6 · 10⁻¹⁹|Die Avogadro-Konstante.
+3|Chemie|Wie heißt die Bindung zwischen Metall- und Nichtmetall-Ionen wie im Kochsalz?|Ionenbindung|Metallbindung|Wasserstoffbrücke|Atombindung|Die Ionen ziehen sich durch entgegengesetzte Ladungen an.
+3|Chemie|Wie viele Elektronen passen auf die erste (innerste) Elektronenschale?|2|8|18|1|Die zweite Schale fasst bis zu 8 Elektronen.
+3|Chemie|Welches Element ist das schwerste natürlich in größeren Mengen vorkommende?|Uran|Blei|Gold|Plutonium|Uran hat die Ordnungszahl 92.
+3|Chemie|Welches Element ist bei Raumtemperatur ein flüssiges Nichtmetall?|Brom|Quecksilber|Chlor|Jod|Quecksilber ist ebenfalls flüssig, aber ein Metall.
+3|Chemie|Wie heißt die Formel von Schwefelsäure?|H₂SO₄|HCl|HNO₃|H₂CO₃|HCl ist Salzsäure, HNO₃ Salpetersäure, H₂CO₃ Kohlensäure.
+3|Chemie|Welche Elektronen bestimmen das chemische Verhalten eines Atoms vor allem?|Die Valenzelektronen (äußere Schale)|Die Elektronen der innersten Schale|Die Neutronen|Die Protonen|Atome streben oft eine volle Außenschale an (Oktettregel).
+3|Chemie|Wofür wird das Haber-Bosch-Verfahren vor allem genutzt?|Herstellung von Ammoniak|Herstellung von Benzin|Herstellung von Stahl|Herstellung von Kunststoff|Fritz Haber und Carl Bosch entwickelten es; Ammoniak ist Grundstoff für Kunstdünger.
+3|Chemie|Wie nennt man Kohlenwasserstoffe mit nur Einfachbindungen?|Alkane|Alkene|Alkine|Aromaten|Alkene haben Doppel-, Alkine Dreifachbindungen.
+3|Chemie|Welches Gas macht etwa 0,9 % der Luft aus?|Argon|Kohlendioxid|Neon|Helium|CO₂ macht nur etwa 0,04 % aus.
+3|Chemie|Welches Metall schmilzt schon in der warmen Hand (bei etwa 30 °C)?|Gallium|Quecksilber|Zinn|Aluminium|Gallium schmilzt bei 29,8 °C. Quecksilber ist schon bei Raumtemperatur flüssig.
+3|Chemie|Wie heißt der Vorgang, bei dem ein Stoff Elektronen abgibt?|Oxidation|Reduktion|Neutralisation|Kristallisation|Merkhilfe: Oxidation ist Elektronenabgabe, Reduktion ist Elektronenaufnahme.
+3|Chemie|Welches Element macht Diamanten und Graphit aus?|Kohlenstoff|Silizium|Bor|Schwefel|Gleicher Stoff, andere Anordnung der Atome – man nennt das Modifikationen.
+1|Geografie|Wie viele Kontinente gibt es nach der in Deutschland üblichen Zählung?|7|5|6|8|Afrika, Antarktika, Asien, Australien (Ozeanien), Europa, Nordamerika, Südamerika.
+1|Geografie|Welcher Kontinent liegt am Südpol?|Antarktika|Australien|Südamerika|Afrika|Die Antarktis ist fast vollständig mit Eis bedeckt.
+1|Geografie|Wie heißt die gedachte Linie, die die Erde in Nord- und Südhalbkugel teilt?|Äquator|Nullmeridian|Wendekreis|Polarkreis|Der Äquator ist rund 40.075 km lang.
+1|Geografie|Durch welche Stadt verläuft der Nullmeridian?|Greenwich (London)|Paris|Berlin|Rom|Seit 1884 gilt der Meridian von Greenwich international als Nulllinie.
+1|Geografie|Welche Insel ist die größte Deutschlands?|Rügen|Usedom|Sylt|Fehmarn|Rügen liegt in der Ostsee und ist rund 926 km² groß.
+1|Geografie|In welchem Bundesland liegt München?|Bayern|Baden-Württemberg|Hessen|Sachsen|München ist die Landeshauptstadt Bayerns.
+1|Geografie|An welchem Fluss liegt Hamburg?|Elbe|Weser|Rhein|Oder|Hamburg hat einen der größten Häfen Europas.
+1|Geografie|In welchem Land steht die Freiheitsstatue?|USA|Frankreich|Kanada|Großbritannien|Sie steht in New York, war aber ein Geschenk Frankreichs (1886).
+1|Geografie|Welches Meer liegt zwischen Europa und Afrika?|Mittelmeer|Nordsee|Rotes Meer|Schwarzes Meer|Über die Straße von Gibraltar ist es mit dem Atlantik verbunden.
+1|Geografie|Welcher Fluss fließt durch Wien, Budapest und Belgrad?|Donau|Rhein|Elbe|Moldau|Die Donau verbindet vier europäische Hauptstädte: Wien, Bratislava, Budapest und Belgrad.
+1|Geografie|In welcher Himmelsrichtung geht die Sonne auf?|Osten|Westen|Norden|Süden|Merkhilfe: „Im Osten geht die Sonne auf, im Süden nimmt sie ihren Lauf, im Westen wird sie untergehn …“
+1|Geografie|Wie heißt das große Korallenriff vor der Küste Australiens?|Great Barrier Reef|Belize Reef|Rotes Riff|Pazifik-Riff|Es ist das größte Korallenriff der Erde.
+1|Geografie|Welcher Ozean liegt zwischen Europa und Amerika?|Atlantik|Pazifik|Indischer Ozean|Südlicher Ozean|Der Atlantik ist der zweitgrößte Ozean.
+1|Geografie|Welches Land hat die Form eines Stiefels?|Italien|Griechenland|Spanien|Norwegen|Sizilien liegt vor der „Stiefelspitze“.
+1|Geografie|In welchem Bundesland liegt der Brocken, der höchste Berg Norddeutschlands?|Sachsen-Anhalt|Niedersachsen|Thüringen|Hessen|Der Brocken im Harz ist 1141 m hoch.
+2|Geografie|Wie heißt die Linie im Pazifik, an der das Kalenderdatum wechselt?|Datumsgrenze|Äquator|Nullmeridian|Polarkreis|Überquert man sie nach Westen, springt das Datum einen Tag vor.
+2|Geografie|Welches Meer ist so salzig, dass man fast von selbst darin schwimmt?|Totes Meer|Rotes Meer|Kaspisches Meer|Ostsee|Sein Salzgehalt liegt bei über 30 % – rund zehnmal so viel wie im Ozean.
+2|Geografie|Welcher ist der tiefste Punkt der Weltmeere?|Marianengraben|Puerto-Rico-Graben|Tongagraben|Japangraben|Das Challengertief ist rund 11.000 m tief.
+2|Geografie|Welches Land hat die längste Küstenlinie der Welt?|Kanada|Australien|Norwegen|Russland|Kanada hat über 200.000 km Küste – dank unzähliger Inseln und Buchten.
+2|Geografie|Welcher Wasserfall liegt an der Grenze zwischen Kanada und den USA?|Niagarafälle|Victoriafälle|Iguazú-Fälle|Angel Falls|Die Victoriafälle liegen in Afrika, Iguazú in Südamerika.
+2|Geografie|Wie heißt der höchste Wasserfall der Erde?|Salto Ángel|Niagarafälle|Victoriafälle|Iguazú-Fälle|Der Salto Ángel in Venezuela stürzt rund 979 m in die Tiefe.
+2|Geografie|Welcher ist der höchste Berg Europas, wenn man den Kaukasus dazurechnet?|Elbrus|Mont Blanc|Matterhorn|Großglockner|Der Elbrus ist 5642 m hoch; der Mont Blanc (4806 m) ist der höchste der Alpen.
+2|Geografie|Welcher Fluss ist der längste der Erde (nach üblicher Messung)?|Nil|Amazonas|Jangtsekiang|Mississippi|Nil und Amazonas sind etwa gleich lang; je nach Messung liegt der Nil knapp vorn.
+2|Geografie|Welche Linie trennt die Tropen nach Norden ab?|Nördlicher Wendekreis|Nördlicher Polarkreis|Äquator|Nullmeridian|Am nördlichen Wendekreis steht die Sonne am 21. Juni mittags senkrecht.
+2|Geografie|Welches Gebirge erstreckt sich entlang der Westküste Südamerikas?|Anden|Rocky Mountains|Himalaya|Atlas|Die Anden sind das längste Gebirge der Erde (über 7000 km).
+2|Geografie|In welchem Land liegt der Ayers Rock (Uluru)?|Australien|Neuseeland|Südafrika|USA|Der rote Sandsteinfelsen ist den Aborigines heilig.
+2|Geografie|Welcher See ist der größte Afrikas?|Viktoriasee|Tanganjikasee|Malawisee|Tschadsee|Er liegt in Tansania, Uganda und Kenia; aus ihm fließt der Weiße Nil.
+2|Geografie|Welcher Fluss fließt durch Bagdad?|Tigris|Euphrat|Jordan|Nil|Zwischen Euphrat und Tigris lag das antike Mesopotamien.
+2|Geografie|Welcher Ozean ist der kleinste?|Arktischer Ozean (Nordpolarmeer)|Indischer Ozean|Atlantik|Südlicher Ozean|Er ist großteils von Meereis bedeckt.
+2|Geografie|Welcher Staat der USA ist flächenmäßig der größte?|Alaska|Texas|Kalifornien|Montana|Alaska ist mehr als doppelt so groß wie Texas.
+2|Geografie|Was ist eine Halbinsel?|Land, das an drei Seiten von Wasser umgeben ist|Eine halb überflutete Insel|Eine Insel in einem Fluss|Ein Gebirge im Meer|Beispiele: Iberische Halbinsel, Jütland, Krim.
+2|Geografie|Welches Land liegt sowohl in Europa als auch in Asien und hat die größte Fläche?|Russland|Türkei|Kasachstan|Georgien|Der Ural gilt als Grenze; der größte Teil Russlands liegt in Asien.
+2|Geografie|In welchem Land liegt der Fujisan?|Japan|China|Südkorea|Indonesien|Der Vulkan ist mit 3776 m der höchste Berg Japans.
+3|Geografie|Wie lang ist der Erdumfang am Äquator ungefähr?|40.000 km|12.700 km|100.000 km|25.000 km|Genau rund 40.075 km. Der Erddurchmesser beträgt etwa 12.756 km.
+3|Geografie|Welche Wüste liegt größtenteils in der Mongolei und China?|Gobi|Taklamakan|Kalahari|Thar|Die Gobi ist eine kalte Wüste mit sehr kalten Wintern.
+3|Geografie|Welcher Breitengrad ist der Äquator?|0°|90°|180°|23,5°|Die Pole liegen bei 90° Nord bzw. 90° Süd.
+3|Geografie|Wie heißt der Kanal, der Mittelmeer und Rotes Meer verbindet?|Suezkanal|Panamakanal|Nord-Ostsee-Kanal|Korinth-Kanal|Er wurde 1869 eröffnet; Schiffe sparen den Weg um Afrika.
+3|Geografie|Welcher ist der meistbefahrene künstliche Seeweg der Welt?|Nord-Ostsee-Kanal|Suezkanal|Panamakanal|Rhein-Main-Donau-Kanal|Gemessen an der Zahl der Schiffe liegt der Kanal in Schleswig-Holstein vorn.
+3|Geografie|Was ist ein Fjord?|Ein von Gletschern ausgeschürftes, vom Meer geflutetes Tal|Ein flacher Küstensee|Eine Flussmündung mit Delta|Ein Vulkankrater|Typisch für Norwegen, Island, Neuseeland und Chile.
+3|Geografie|Welcher Fluss bildet einen großen Teil der Grenze zwischen Deutschland und Polen?|Oder|Elbe|Weichsel|Neiße allein|Oder und Lausitzer Neiße bilden die Grenze.
+3|Geografie|Welcher ist der größte See der Erde?|Kaspisches Meer|Oberer See|Viktoriasee|Baikalsee|Trotz des Namens ist das Kaspische Meer ein abflussloser Salzsee.
+3|Geografie|In welchem Land liegt die Atacama-Wüste?|Chile|Peru|Bolivien|Argentinien|Sie erstreckt sich entlang der Pazifikküste im Norden Chiles.
+3|Geografie|Auf welcher Insel liegt der Vulkan Ätna?|Sizilien|Sardinien|Korsika|Kreta|Der Ätna ist mit rund 3300 m der höchste aktive Vulkan Europas.
+3|Geografie|Wie heißt der Ring aus Vulkanen und Erdbebengebieten rund um den Pazifik?|Pazifischer Feuerring|Atlantischer Gürtel|Ring des Poseidon|Asiatischer Vulkanbogen|Dort liegen rund 75 % der aktiven Vulkane der Erde.
+3|Geografie|Welcher Fluss mündet bei New Orleans in den Golf von Mexiko?|Mississippi|Colorado|Rio Grande|Hudson|Zusammen mit dem Missouri ist er eines der längsten Flusssysteme der Welt.
+3|Geografie|Welche Hauptstadt liegt am südlichsten?|Wellington|Canberra|Buenos Aires|Kapstadt|Wellington (Neuseeland) liegt auf rund 41° südlicher Breite.
+3|Geografie|Welcher Berg ist der höchste Nordamerikas?|Denali|Mount Whitney|Mount Logan|Pico de Orizaba|Der Denali in Alaska ist rund 6190 m hoch.
+3|Geografie|Was misst die Richterskala bzw. Magnitude?|Die Stärke eines Erdbebens|Die Windgeschwindigkeit|Die Höhe von Wellen|Die Temperatur von Lava|Jede Stufe mehr bedeutet etwa 32-mal so viel freigesetzte Energie.
+3|Geografie|In welcher Stadt treffen Deutschland, Frankreich und die Schweiz am Dreiländereck zusammen?|Basel|Konstanz|Straßburg|Lindau|Das Dreiländereck liegt am Rhein im Basler Hafen.
+3|Geografie|Wie viele Nachbarländer hat Deutschland?|9|8|10|7|Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien, Niederlande.

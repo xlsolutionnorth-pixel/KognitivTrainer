@@ -120,7 +120,7 @@ h1{font-size:26px;margin:4px 0 2px} h2{font-size:21px;margin:0 0 12px} h3{font-s
 <script>
 "use strict";
 /* =========================================================================
-   KognitivTrainer – 500 Aufgaben, alles offline, Speicherung im Gerät
+   KognitivTrainer – 2500 Aufgaben, alles offline, Speicherung im Gerät
    ========================================================================= */
 const CATS = {
   rechnen:     {name:"Rechnen & Logik",          ico:"🧮", desc:"Kopfrechnen, Zahlenreihen, Logikrätsel"},
@@ -640,6 +640,42 @@ const PLAYERS = {
     const reveal = c => els(".opt").forEach(b => { const v=+b.dataset.v; b.disabled=true; if(v===ans) b.classList.add("right"); else if(v===c) b.classList.add("wrong"); });
     els(".opt").forEach(b => b.onclick = () => { const v=+b.dataset.v; reveal(v); finish(t, v===ans, {msg:`Es waren ${ans}.`}); });
     startTimer(t, () => { reveal(-1); finish(t, false, {timeout:true, msg:`Es waren ${ans}.`}); });
+  },
+  /* N-Back (Arbeitsgedächtnis) */
+  nback(t, body){
+    const p = t.p, L = "BCDFGHJKLMNPQRSTVXZ".split(""), seq = [];
+    for(let i = 0; i < p.trials; i++){
+      if(i >= p.n && Math.random() < p.rate) seq.push(seq[i - p.n]);
+      else { let c; do { c = pick(L); } while(i >= p.n && c === seq[i - p.n]); seq.push(c); }
+    }
+    const targets = seq.filter((c, i) => i >= p.n && c === seq[i - p.n]).length;
+    let i = -1, hits = 0, fa = 0, pressed = false;
+    body.innerHTML = `<div class="question">${esc(t.q)}</div><div class="stage">
+      <div class="muted" id="cnt">Die ersten ${p.n} Buchstaben nur merken.</div>
+      <div class="bigdigit" id="ltr"></div>
+      <button class="btn primary" id="go">Start</button></div>`;
+    el("#go").onclick = () => {
+      el("#go").outerHTML = `<button class="zone" id="same" style="height:150px;background:var(--card2)">Gleich wie vor ${p.n} ✓</button>`;
+      el("#same").addEventListener("pointerdown", () => {
+        if(DONE || pressed || i < 0) return; pressed = true;
+        const z = el("#same");
+        if(i >= p.n && seq[i] === seq[i - p.n]){ hits++; z.style.background = "var(--ok)"; buzz("ok"); }
+        else { fa++; z.style.background = "var(--bad)"; buzz("bad"); }
+      });
+      next();
+    };
+    function next(){
+      i++;
+      if(i >= seq.length) return done();
+      pressed = false; el("#same").style.background = "var(--card2)";
+      el("#ltr").textContent = seq[i]; el("#cnt").textContent = `${i + 1} / ${seq.length}`;
+      T.set(() => { el("#ltr").textContent = ""; T.set(next, 350); }, p.ms - 350);
+    }
+    function done(){
+      const rated = seq.length - p.n, miss = targets - hits, acc = (rated - miss - fa) / rated;
+      finish(t, acc >= 0.8 && (targets === 0 || hits / targets >= 0.6),
+        {msg: `Treffer ${hits} von ${targets} · Fehlalarme ${fa} · Genauigkeit ${Math.round(acc * 100)} %`, metric: {v: Math.round(acc * 100), unit: "%"}});
+    }
   },
   /* Einfache Reaktion */
   react(t, body){

@@ -1,0 +1,135 @@
+# Erweiterung 2 – Format: Stufe|Thema|Frage|richtige Antwort|falsch 1|falsch 2|falsch 3|Erklärung
+1|Mathematik|Wie viele Seiten hat ein Sechseck?|6|5|7|8|„Hexa“ bedeutet sechs – deshalb heißt das Sechseck auch Hexagon.
+1|Mathematik|Wie viele Ecken hat ein Würfel?|8|6|12|4|Ein Würfel hat 8 Ecken, 12 Kanten und 6 Flächen.
+1|Mathematik|Wie viele Kanten hat ein Würfel?|12|8|6|10|4 Kanten oben, 4 unten und 4 senkrechte.
+1|Mathematik|Wie viel Grad hat ein rechter Winkel?|90°|180°|45°|60°|Ein rechter Winkel wird oft mit einem Viertelkreis und Punkt markiert.
+1|Mathematik|Wie viel Grad hat ein voller Kreis?|360°|180°|100°|400°|Die Einteilung in 360 Grad geht auf die Babylonier zurück.
+1|Mathematik|Welche Zahl ist die kleinste Primzahl?|2|1|3|0|2 ist auch die einzige gerade Primzahl. Die 1 zählt nicht als Primzahl.
+1|Mathematik|Was ist das Ergebnis einer Multiplikation?|Produkt|Summe|Differenz|Quotient|Summe = Addition, Differenz = Subtraktion, Quotient = Division.
+1|Mathematik|Was ist das Ergebnis einer Addition?|Summe|Produkt|Quotient|Faktor|Die Zahlen, die addiert werden, heißen Summanden.
+1|Mathematik|Wie viele Nullen hat eine Million?|6|5|7|9|1.000.000 = 10⁶. Eine Milliarde hat 9 Nullen.
+1|Mathematik|Wie heißt ein Dreieck mit drei gleich langen Seiten?|Gleichseitig|Gleichschenklig|Rechtwinklig|Stumpfwinklig|Im gleichseitigen Dreieck sind auch alle Winkel gleich: je 60°.
+1|Mathematik|Was ist die Hälfte von einem Drittel?|Ein Sechstel|Ein Fünftel|Ein Viertel|Zwei Drittel|1/3 ÷ 2 = 1/6.
+1|Mathematik|Wie viele Minuten sind eine Dreiviertelstunde?|45|30|40|75|3/4 von 60 Minuten = 45 Minuten.
+1|Mathematik|Welche Zahl ist gerade?|128|127|333|1001|Gerade Zahlen enden auf 0, 2, 4, 6 oder 8.
+1|Mathematik|Wie heißt die Linie, die durch den Mittelpunkt eines Kreises von Rand zu Rand geht?|Durchmesser|Radius|Sehne|Tangente|Der Durchmesser ist doppelt so lang wie der Radius.
+1|Mathematik|Wie viele Flächen hat ein Würfel?|6|4|8|12|Darum hat ein Spielwürfel die Augenzahlen 1 bis 6.
+1|Mathematik|Was ergibt eine Zahl mal null?|Null|Die Zahl selbst|Eins|Unendlich|Jede Zahl multipliziert mit 0 ergibt 0.
+1|Mathematik|Wie viel ist 10 % von 250?|25|2,5|10|50|10 % ist ein Zehntel: 250 ÷ 10 = 25.
+1|Mathematik|Wie heißt ein Viereck mit vier rechten Winkeln und vier gleich langen Seiten?|Quadrat|Raute|Rechteck|Trapez|Ein Rechteck hat auch vier rechte Winkel, aber nicht unbedingt gleich lange Seiten.
+1|Mathematik|Was ist die Quersumme von 352?|10|9|11|352|3 + 5 + 2 = 10.
+1|Mathematik|Wie viele Zentimeter hat ein Meter?|100|10|1000|60|„Zenti“ bedeutet ein Hundertstel.
+1|Mathematik|Für welche Zahl steht das römische Zahlzeichen „X“?|10|5|50|100|I = 1, V = 5, X = 10, L = 50, C = 100.
+1|Mathematik|Wie viele Grad hat ein gestreckter Winkel?|180°|90°|360°|270°|Ein gestreckter Winkel sieht aus wie eine gerade Linie.
+1|Mathematik|Wie heißt die Zahl unter dem Bruchstrich?|Nenner|Zähler|Teiler|Faktor|Oben steht der Zähler, unten der Nenner.
+1|Mathematik|Was ist 7 × 8?|56|54|48|64|Merkhilfe: 5, 6, 7, 8 → 56 = 7 × 8.
+2|Mathematik|Wie lauten die ersten Nachkommastellen der Kreiszahl π?|3,14159|3,14259|3,16159|3,12159|π ≈ 3,14159 26535 … und hat unendlich viele Nachkommastellen ohne Muster.
+2|Mathematik|Wie viel ist 0,25 als Bruch?|1/4|1/2|2/5|1/25|0,25 = 25/100 = 1/4.
+2|Mathematik|Wie heißt die Zahlenfolge 1, 1, 2, 3, 5, 8, 13 …?|Fibonacci-Folge|Primzahlfolge|Quadratfolge|Pascal-Folge|Jede Zahl ist die Summe der beiden vorherigen – benannt nach Leonardo Fibonacci.
+2|Mathematik|Was ist die Wurzel aus 144?|12|14|11|72|12 × 12 = 144.
+2|Mathematik|Wie viele Primzahlen gibt es zwischen 1 und 20?|8|6|7|10|2, 3, 5, 7, 11, 13, 17, 19.
+2|Mathematik|Was ist 2 hoch 10?|1024|1000|512|2048|2¹⁰ = 1024 – deshalb hat ein Kilobyte (binär) 1024 Byte.
+2|Mathematik|Wie heißt die längste Seite im rechtwinkligen Dreieck?|Hypotenuse|Kathete|Höhe|Basis|Sie liegt dem rechten Winkel gegenüber.
+2|Mathematik|Wie lautet der Satz des Pythagoras?|a² + b² = c²|a + b = c|a² − b² = c|2a + 2b = c²|In jedem rechtwinkligen Dreieck: Summe der Kathetenquadrate = Hypotenusenquadrat.
+2|Mathematik|Wie berechnet man die Fläche eines Kreises?|π · r²|2 · π · r|π · d|r² / 2|2 · π · r ist der Umfang.
+2|Mathematik|Was ist ein Prozent?|Ein Hundertstel|Ein Zehntel|Ein Tausendstel|Ein Fünfzigstel|„Pro cent“ = von hundert. Ein Promille ist ein Tausendstel.
+2|Mathematik|Wie viel ist 15 % von 80?|12|15|8|10|10 % = 8, 5 % = 4 → zusammen 12.
+2|Mathematik|Wie heißt ein Winkel, der größer als 90° und kleiner als 180° ist?|Stumpfer Winkel|Spitzer Winkel|Überstumpfer Winkel|Gestreckter Winkel|Spitz: unter 90°, überstumpf: über 180°.
+2|Mathematik|Wie viele Diagonalen hat ein Fünfeck?|5|4|10|6|Formel: n · (n − 3) / 2 = 5 · 2 / 2 = 5.
+2|Mathematik|Was ist das Ergebnis von (−3) · (−4)?|12|−12|7|−7|Minus mal Minus ergibt Plus.
+2|Mathematik|Was ist 1/3 + 1/6?|1/2|2/9|1/9|2/3|1/3 = 2/6; 2/6 + 1/6 = 3/6 = 1/2.
+2|Mathematik|Was ist die Zahl 1 Milliarde in Zehnerpotenzen?|10⁹|10⁶|10¹²|10⁸|Eine Billion wäre 10¹².
+2|Mathematik|Wie groß ist die Wahrscheinlichkeit, mit einem Würfel eine 6 zu werfen?|1/6|1/2|1/3|1/12|Ein Würfel hat 6 gleich wahrscheinliche Seiten.
+2|Mathematik|Wie viele Möglichkeiten gibt es, 3 Bücher nebeneinander anzuordnen?|6|3|9|8|3! = 3 × 2 × 1 = 6.
+2|Mathematik|Wie viel ist 3! (3 Fakultät)?|6|3|9|27|n! ist das Produkt aller Zahlen von 1 bis n: 1 · 2 · 3 = 6.
+2|Mathematik|Wie heißt ein Körper mit einer kreisförmigen Grundfläche und einer Spitze?|Kegel|Zylinder|Pyramide|Prisma|Eine Pyramide hat dagegen eine eckige Grundfläche.
+2|Mathematik|Welche Zahl ist eine Quadratzahl?|81|50|72|90|81 = 9 × 9.
+2|Mathematik|Wie viel ist ein Drittel von 0,9?|0,3|0,03|0,27|3|0,9 ÷ 3 = 0,3.
+2|Mathematik|Wie heißt die Zahl, die man erhält, wenn man alle Werte addiert und durch ihre Anzahl teilt?|Arithmetisches Mittel|Median|Modus|Spannweite|Der Median ist der mittlere Wert einer sortierten Liste.
+2|Mathematik|Was ist die Hälfte von 2 hoch 8?|128|64|4|256|2⁸ = 256; die Hälfte ist 128 = 2⁷.
+3|Mathematik|Welchen Wert hat die Eulersche Zahl e ungefähr?|2,718|3,141|1,618|1,414|e ≈ 2,71828 ist die Basis des natürlichen Logarithmus.
+3|Mathematik|Wie nennt man das Verhältnis von etwa 1,618, das als besonders harmonisch gilt?|Goldener Schnitt|Eulersche Zahl|Kreiszahl|Wurzel aus 2|Das Verhältnis aufeinanderfolgender Fibonacci-Zahlen nähert sich dem Goldenen Schnitt an.
+3|Mathematik|Was ist √2 ungefähr?|1,414|1,732|1,5|2,236|√2 ≈ 1,41421 ist irrational. √3 ≈ 1,732, √5 ≈ 2,236.
+3|Mathematik|Was ergibt log₁₀(1000)?|3|10|100|30|10³ = 1000, also ist der Zehnerlogarithmus von 1000 gleich 3.
+3|Mathematik|Wie viele Diagonalen hat ein Sechseck?|9|6|12|15|n · (n − 3) / 2 = 6 · 3 / 2 = 9.
+3|Mathematik|Wie lautet die Ableitung von x²?|2x|x|x³/3|2|Potenzregel: (xⁿ)′ = n · xⁿ⁻¹.
+3|Mathematik|Wie viele Kanten hat ein Tetraeder?|6|4|8|12|Ein Tetraeder (Dreieckspyramide) hat 4 Ecken, 6 Kanten und 4 Flächen.
+3|Mathematik|Welche Formel gilt nach Euler für konvexe Polyeder (E = Ecken, K = Kanten, F = Flächen)?|E − K + F = 2|E + K + F = 2|E − K − F = 0|E + K − F = 4|Beim Würfel: 8 − 12 + 6 = 2.
+3|Mathematik|Wie viele platonische Körper gibt es?|5|3|7|unendlich viele|Tetraeder, Würfel, Oktaeder, Dodekaeder und Ikosaeder.
+3|Mathematik|Wie groß ist die Wahrscheinlichkeit, mit zwei Würfeln eine Summe von 7 zu werfen?|1/6|1/12|1/36|7/36|6 von 36 Kombinationen ergeben 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1).
+3|Mathematik|Was ergibt 0,1 + 0,2 mathematisch exakt?|0,3|0,03|0,12|1,2|Mathematisch genau 0,3 – Computer rechnen wegen der Binärdarstellung manchmal 0,30000000000000004.
+3|Mathematik|Wie heißt eine Zahl, die gleich der Summe ihrer echten Teiler ist (z. B. 6 = 1 + 2 + 3)?|Vollkommene Zahl|Primzahl|Quadratzahl|Fibonacci-Zahl|Die nächste vollkommene Zahl ist 28 = 1 + 2 + 4 + 7 + 14.
+3|Mathematik|Wie viele Teilmengen hat eine Menge mit 4 Elementen?|16|8|4|24|2⁴ = 16, die leere Menge und die Menge selbst mitgezählt.
+3|Mathematik|Wer bewies 1995 Fermats letzten Satz?|Andrew Wiles|Grigori Perelman|Carl Friedrich Gauß|Leonhard Euler|Fermat hatte die Vermutung um 1637 an den Rand eines Buches geschrieben.
+3|Mathematik|Welcher deutsche Mathematiker addierte als Schüler blitzschnell die Zahlen von 1 bis 100?|Carl Friedrich Gauß|Bernhard Riemann|Gottfried Wilhelm Leibniz|David Hilbert|Er bildete 50 Paare mit Summe 101: 50 × 101 = 5050.
+3|Mathematik|Wie groß ist die Summe der Zahlen von 1 bis 100?|5050|5000|10.100|4950|n · (n + 1) / 2 = 100 · 101 / 2 = 5050.
+3|Mathematik|Wie viele Ecken hat ein Ikosaeder?|12|20|30|8|Das Ikosaeder hat 20 Dreiecksflächen, 30 Kanten und 12 Ecken.
+3|Mathematik|Wie heißt das Zahlensystem mit nur 0 und 1?|Binärsystem|Dezimalsystem|Hexadezimalsystem|Oktalsystem|Computer rechnen intern im Binär- oder Dualsystem.
+3|Mathematik|Was ist die Binärzahl 1011 im Dezimalsystem?|11|9|13|1011|1·8 + 0·4 + 1·2 + 1·1 = 11.
+3|Mathematik|Welche Zahl hat im Hexadezimalsystem das Zeichen „F“?|15|16|10|14|Hexadezimal: 0–9, dann A = 10 bis F = 15.
+3|Mathematik|Wie heißt die Kurve, die ein geworfener Ball ohne Luftwiderstand beschreibt?|Parabel|Hyperbel|Ellipse|Sinuskurve|Die Flugbahn wird durch eine quadratische Funktion beschrieben.
+1|Physik|Was dehnt sich beim Erwärmen meistens aus?|Die meisten Stoffe|Nur Gase|Nur Metalle|Kein Stoff|Deshalb haben Brücken Dehnungsfugen. Wasser ist zwischen 0 und 4 °C eine Ausnahme.
+1|Physik|Wo ist man ohne Gewicht, also schwerelos?|In einer Raumstation in der Umlaufbahn|Auf einem hohen Berg|Unter Wasser|In einem Flugzeug im Reiseflug|In der Umlaufbahn fällt man ständig mit der Station um die Erde – das fühlt sich schwerelos an.
+1|Physik|In welcher Einheit misst man die Stromstärke?|Ampere|Volt|Watt|Ohm|Benannt nach André-Marie Ampère.
+1|Physik|Was braucht Schall, um sich auszubreiten?|Ein Medium wie Luft oder Wasser|Licht|Ein Vakuum|Elektrischen Strom|Im luftleeren Weltraum ist es deshalb völlig still.
+1|Physik|Was zeigt ein Kompass an?|Die Richtung zum magnetischen Nordpol|Die Uhrzeit|Die Höhe|Die Temperatur|Die Kompassnadel ist ein kleiner Magnet, der sich am Erdmagnetfeld ausrichtet.
+1|Physik|Was passiert mit weißem Licht in einem Glasprisma?|Es wird in Regenbogenfarben zerlegt|Es bleibt weiß|Es wird schwarz|Es wird nur blau|Isaac Newton zeigte so, dass weißes Licht aus allen Farben besteht.
+1|Physik|Was passiert mit Eis, wenn man es erwärmt?|Es schmilzt|Es verdampft sofort|Es wird härter|Es wird schwerer|Beim Schmelzen geht Eis vom festen in den flüssigen Zustand über.
+1|Physik|Warum schwimmt Eis auf Wasser?|Eis hat eine geringere Dichte als Wasser|Eis ist wärmer|Eis enthält Luftblasen aus Salz|Wasser drückt alles nach oben|Wasser dehnt sich beim Gefrieren um etwa 9 % aus.
+1|Physik|Welche Energieform hat ein gespannter Bogen?|Spannenergie|Wärmeenergie|Elektrische Energie|Chemische Energie|Beim Loslassen wird sie in Bewegungsenergie des Pfeils umgewandelt.
+1|Physik|Was ist ein guter elektrischer Leiter?|Kupfer|Gummi|Holz|Glas|Gummi, Holz und Glas sind Isolatoren.
+1|Physik|Welche Pole ziehen sich bei Magneten an?|Nordpol und Südpol|Nordpol und Nordpol|Südpol und Südpol|Alle Pole gleich|Gleiche Pole stoßen sich ab, ungleiche ziehen sich an.
+1|Physik|Wie nennt man die Bewegungsenergie?|Kinetische Energie|Potenzielle Energie|Thermische Energie|Kernenergie|Lageenergie heißt potenzielle Energie.
+1|Physik|In welcher Einheit misst man Energie?|Joule|Newton|Pascal|Volt|Auch Kilowattstunden (kWh) sind eine Energieeinheit: 1 kWh = 3,6 Millionen Joule.
+2|Physik|Wie schnell ist der Schall in Luft ungefähr?|343 m/s|34 m/s|3430 m/s|300.000 km/s|Bei 20 °C rund 343 m/s – etwa 1235 km/h.
+2|Physik|Wer formulierte das Gravitationsgesetz?|Isaac Newton|Galileo Galilei|Albert Einstein|Johannes Kepler|Newton veröffentlichte es 1687 in seinem Werk „Principia“.
+2|Physik|Welches Gesetz besagt „Kraft = Masse × Beschleunigung“?|Zweites Newtonsches Gesetz|Ohmsches Gesetz|Hookesches Gesetz|Keplersches Gesetz|F = m · a.
+2|Physik|Mit welcher Beschleunigung fällt ein Körper auf der Erde ungefähr (ohne Luftwiderstand)?|9,81 m/s²|1,62 m/s²|98,1 m/s²|3,71 m/s²|Auf dem Mond sind es nur etwa 1,62 m/s².
+2|Physik|Was besagt der Energieerhaltungssatz?|Energie geht nicht verloren, sie wird nur umgewandelt|Energie wird immer mehr|Energie verschwindet mit der Zeit|Nur Wärme bleibt erhalten|In einem abgeschlossenen System bleibt die Gesamtenergie gleich.
+2|Physik|Wie heißt die Einheit des elektrischen Widerstands?|Ohm|Volt|Ampere|Farad|Zeichen: Ω (Omega).
+2|Physik|Was misst man in Pascal?|Druck|Kraft|Energie|Leistung|1 Pascal = 1 Newton pro Quadratmeter. Der Luftdruck beträgt etwa 1013 hPa.
+2|Physik|Warum ist der Himmel blau?|Blaues Licht wird in der Luft stärker gestreut|Das Meer spiegelt sich|Die Luft ist blau gefärbt|Die Sonne strahlt nur blaues Licht|Rayleigh-Streuung: kurzwelliges blaues Licht wird an den Luftmolekülen stärker gestreut.
+2|Physik|Welche Strahlung hat die kürzeste Wellenlänge?|Gammastrahlung|Infrarotstrahlung|Radiowellen|Sichtbares Licht|Reihenfolge von lang nach kurz: Radio, Mikrowellen, Infrarot, Licht, UV, Röntgen, Gamma.
+2|Physik|Wie heißt der Effekt, dass sich der Ton eines vorbeifahrenden Krankenwagens ändert?|Doppler-Effekt|Tyndall-Effekt|Treibhauseffekt|Photoeffekt|Kommt die Quelle näher, wird der Ton höher; entfernt sie sich, wird er tiefer.
+2|Physik|Bei welcher Temperatur hat Wasser seine größte Dichte?|4 °C|0 °C|100 °C|−4 °C|Deshalb frieren Seen von oben zu; am Grund bleibt Wasser mit etwa 4 °C.
+2|Physik|Was ist ein Elektron?|Ein negativ geladenes Teilchen|Ein positiv geladenes Teilchen|Ein ungeladenes Teilchen im Kern|Ein Lichtteilchen|Elektronen umgeben den Atomkern; Protonen sind positiv geladen.
+2|Physik|Welches Instrument misst den Luftdruck?|Barometer|Thermometer|Hygrometer|Anemometer|Hygrometer: Luftfeuchte, Anemometer: Windgeschwindigkeit.
+2|Physik|Wer gilt als Begründer der Quantentheorie (1900)?|Max Planck|Albert Einstein|Niels Bohr|Werner Heisenberg|Planck erkannte, dass Energie in kleinen Portionen (Quanten) abgegeben wird.
+2|Physik|Wie heißen Lichtteilchen?|Photonen|Elektronen|Neutronen|Quarks|Photonen haben keine Ruhemasse und bewegen sich mit Lichtgeschwindigkeit.
+2|Physik|Was ist der Unterschied zwischen Masse und Gewichtskraft?|Masse ist überall gleich, die Gewichtskraft hängt von der Schwerkraft ab|Es gibt keinen Unterschied|Die Masse hängt vom Ort ab|Gewichtskraft misst man in Kilogramm|Auf dem Mond hat man dieselbe Masse, wiegt aber nur etwa ein Sechstel.
+2|Physik|Wie heißt die Wärmeübertragung durch Strahlung, z. B. von der Sonne?|Wärmestrahlung|Wärmeleitung|Konvektion|Verdunstung|Wärmeleitung braucht Kontakt, Konvektion strömende Stoffe; Strahlung geht auch durch das Vakuum.
+2|Physik|Welche Linse sammelt Licht in einem Brennpunkt?|Sammellinse (konvex)|Zerstreuungslinse (konkav)|Planlinse|Keine Linse|Eine Lupe ist eine Sammellinse.
+2|Physik|In welchem Zustand befinden sich die Teilchen eines Gases?|Sie bewegen sich frei und schnell|Sie sind fest angeordnet|Sie liegen dicht aneinander und gleiten|Sie bewegen sich gar nicht|Deshalb füllt ein Gas jeden Raum vollständig aus.
+2|Physik|Was ist Kernspaltung?|Ein schwerer Atomkern zerfällt in leichtere Kerne|Zwei leichte Kerne verschmelzen|Ein Elektron verlässt das Atom|Ein Molekül zerfällt in Atome|Otto Hahn und Fritz Straßmann entdeckten sie 1938; Lise Meitner erklärte sie physikalisch.
+2|Physik|Woher bezieht die Sonne ihre Energie?|Kernfusion von Wasserstoff zu Helium|Verbrennung von Kohle|Kernspaltung von Uran|Elektrischen Strom|In ihrem Kern herrschen rund 15 Millionen Grad.
+2|Physik|Wie lange braucht Licht vom Mond zur Erde ungefähr?|Etwa 1,3 Sekunden|Etwa 8 Minuten|Etwa 1 Stunde|Etwa 0,01 Sekunden|Der Mond ist rund 384.000 km entfernt.
+2|Physik|Was passiert beim Kurzschluss?|Strom fließt ohne nennenswerten Widerstand, sehr hohe Stromstärke|Der Strom wird abgeschaltet|Die Spannung steigt stark|Es fließt kein Strom|Sicherungen unterbrechen den Stromkreis, bevor Kabel überhitzen.
+2|Physik|Was gibt die Einheit Kilowattstunde an?|Energie|Leistung|Spannung|Stromstärke|1 kWh ist die Energie, die ein Gerät mit 1000 Watt in einer Stunde verbraucht.
+3|Physik|Wie lautet die Formel für die kinetische Energie?|E = ½ · m · v²|E = m · g · h|E = m · c²|E = F · s²|Doppelte Geschwindigkeit bedeutet vierfache Bewegungsenergie – wichtig für den Bremsweg.
+3|Physik|Wie lautet die Formel für die Lageenergie?|E = m · g · h|E = ½ · m · v²|E = U · I|E = p · V|Masse mal Fallbeschleunigung mal Höhe.
+3|Physik|Wofür erhielt Albert Einstein den Nobelpreis?|Für die Erklärung des Photoeffekts|Für die Relativitätstheorie|Für die Atombombe|Für E = mc²|Er erhielt den Physik-Nobelpreis 1921 für den photoelektrischen Effekt.
+3|Physik|Was besagt die Heisenbergsche Unschärferelation?|Ort und Impuls eines Teilchens sind nicht gleichzeitig beliebig genau bestimmbar|Licht ist immer gleich schnell|Energie bleibt erhalten|Jede Kraft hat eine Gegenkraft|Werner Heisenberg formulierte sie 1927.
+3|Physik|Wie lautet das dritte Newtonsche Gesetz?|Actio = Reactio|F = m · a|Ein Körper bleibt in Ruhe, solange keine Kraft wirkt|E = mc²|Jede Kraft erzeugt eine gleich große Gegenkraft – so funktioniert auch ein Raketenantrieb.
+3|Physik|Welche Teilchen bilden Protonen und Neutronen?|Quarks|Elektronen|Photonen|Neutrinos|Ein Proton besteht aus zwei Up- und einem Down-Quark.
+3|Physik|Wie heißt das 2012 am CERN nachgewiesene Teilchen?|Higgs-Boson|Graviton|Tachyon|Neutrino|Es wurde 1964 von Peter Higgs und anderen vorhergesagt.
+3|Physik|Was beschreibt die Entropie?|Das Maß für Unordnung bzw. Energieverteilung in einem System|Die Temperatur eines Körpers|Die Masse eines Atoms|Den Druck in einem Gas|Nach dem 2. Hauptsatz der Thermodynamik nimmt sie in abgeschlossenen Systemen nie ab.
+3|Physik|Wie lautet die Formel für elektrische Leistung?|P = U · I|P = U / I|P = R · I|P = m · a|Leistung = Spannung × Stromstärke.
+3|Physik|Was ist ein Supraleiter?|Ein Material ohne elektrischen Widerstand unterhalb einer Sprungtemperatur|Ein besonders guter Isolator|Ein sehr starker Magnet aus Eisen|Ein Halbleiter in Solarzellen|Supraleiter werden z. B. für die Magnete von MRT-Geräten genutzt.
+3|Physik|Wie groß ist die Elementarladung ungefähr?|1,6 · 10⁻¹⁹ Coulomb|9,81 Coulomb|6,02 · 10²³ Coulomb|3 · 10⁸ Coulomb|Das ist die Ladung eines Protons (bzw. negativ beim Elektron).
+3|Physik|Welche physikalische Größe hat die Einheit Tesla?|Magnetische Flussdichte|Elektrische Spannung|Frequenz|Lichtstärke|Benannt nach Nikola Tesla. Das Erdmagnetfeld hat etwa 50 Mikrotesla.
+3|Physik|Was besagt das Archimedische Prinzip?|Der Auftrieb ist gleich der Gewichtskraft der verdrängten Flüssigkeit|Druck ist Kraft pro Fläche|Warme Luft steigt auf|Licht wird gebrochen|Archimedes soll es in der Badewanne entdeckt haben („Heureka!“).
+3|Physik|Was ist die Halbwertszeit?|Die Zeit, nach der die Hälfte radioaktiver Kerne zerfallen ist|Die halbe Lebensdauer eines Sterns|Die Zeit bis zum Siedepunkt|Die halbe Umlaufzeit eines Planeten|Kohlenstoff-14 hat eine Halbwertszeit von rund 5730 Jahren.
+3|Physik|Wie heißt das Messgerät für elektrische Spannung?|Voltmeter|Amperemeter|Ohmmeter|Barometer|Ein Voltmeter wird parallel, ein Amperemeter in Reihe geschaltet.
+3|Physik|Was ist ein Laser?|Gebündeltes Licht einer Wellenlänge|Eine besonders helle Glühbirne|Ein Röntgengerät|Ein Magnetfeld|„Light Amplification by Stimulated Emission of Radiation“.
+3|Physik|Wie verhält sich der Bremsweg, wenn sich die Geschwindigkeit verdoppelt?|Er wird etwa viermal so lang|Er bleibt gleich|Er verdoppelt sich|Er wird achtmal so lang|Die Bewegungsenergie wächst mit dem Quadrat der Geschwindigkeit.
+3|Physik|Welche Kraft hält Atomkerne zusammen?|Starke Wechselwirkung|Schwerkraft|Elektromagnetische Kraft|Reibungskraft|Sie ist die stärkste der vier Grundkräfte, wirkt aber nur über winzige Entfernungen.
+3|Physik|Wer entdeckte die elektromagnetische Induktion (1831)?|Michael Faraday|James Clerk Maxwell|Alessandro Volta|Georg Ohm|Darauf beruhen Generatoren und Transformatoren.
+3|Physik|Welche Strahlung lässt sich schon durch ein Blatt Papier abschirmen?|Alphastrahlung|Betastrahlung|Gammastrahlung|Röntgenstrahlung|Beta braucht z. B. Aluminium, Gamma dicke Blei- oder Betonwände.
+3|Physik|Wie heißt die SI-Einheit der Lichtstärke?|Candela|Lumen|Lux|Watt|Lumen misst den Lichtstrom, Lux die Beleuchtungsstärke.
+3|Physik|Bei wie viel Grad Fahrenheit kocht Wasser?|212 °F|100 °F|180 °F|32 °F|Wasser gefriert bei 32 °F und kocht bei 212 °F.
+3|Physik|Wie heißt die Spannung im deutschen Haushaltsstromnetz?|230 Volt|110 Volt|400 Volt|12 Volt|Drehstrom (Starkstrom) hat 400 Volt, in den USA sind es etwa 120 Volt.
+3|Physik|Wie hoch ist die Netzfrequenz in Europa?|50 Hertz|60 Hertz|100 Hertz|230 Hertz|In Nordamerika sind es 60 Hertz.
+3|Physik|Was ist ein Lichtjahr ungefähr in Kilometern?|9,5 Billionen km|300.000 km|150 Millionen km|1 Milliarde km|Rund 9,46 · 10¹² km.
+3|Physik|Wie heißt das Phänomen, dass ein Löffel im heißen Tee warm wird?|Wärmeleitung|Wärmestrahlung|Konvektion|Kondensation|Metalle leiten Wärme besonders gut.
+3|Physik|Welches Gerät wandelt Bewegungsenergie in elektrische Energie um?|Generator|Elektromotor|Transformator|Akku|Ein Elektromotor macht genau das Umgekehrte.
+3|Physik|Wie heißt die Einheit der elektrischen Kapazität?|Farad|Henry|Weber|Siemens|Benannt nach Michael Faraday. Henry ist die Einheit der Induktivität, Siemens die des Leitwerts.

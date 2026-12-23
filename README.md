@@ -1,6 +1,6 @@
 # KognitivTrainer
 
-Android-App mit **1000 Aufgaben** zum Trainieren von Kopf und Reaktion – komplett offline, alle Ergebnisse bleiben auf dem Handy.
+Android-App mit **2500 Aufgaben** zum Trainieren von Kopf und Reaktion – komplett offline, alle Ergebnisse bleiben auf dem Handy.
 
 ## Download
 
@@ -14,11 +14,11 @@ Auf dem Handy öffnen, herunterladen und installieren (beim ersten Mal „Instal
 
 | Bereich | Anzahl | Aufgaben |
 |---|---|---|
-| 🧮 Rechnen & Logik | 160 | Kopfrechnen, Prozent, Brüche, Gleichungen, Zahlenreihen, Logikrätsel, Textaufgaben |
-| 📐 Geometrie & Raum | 120 | Fläche & Umfang, Winkel, Pythagoras, Körper, mentale Rotation, Spiegelbilder, Koordinaten |
-| 🧠 Gedächtnis & Aufmerksamkeit | 120 | Zahlen merken (vor-/rückwärts), Farbfolgen, Wörter merken, Positionen merken, Stroop-Test, „Finde das Andere“, Symbole zählen |
-| ⚡ Reaktion & Tempo | 100 | Reaktionstest, Go/No-Go, Pfeil-Richtung (Flanker), schneller Vergleich, Schulte-Tabelle, Ziele treffen, Rechen-Sprint |
-| 🌍 Allgemeinwissen | 500 | Geografie, Geschichte, Naturwissenschaft, Biologie & Mensch, Astronomie, Kunst & Literatur, Musik, Sport, Sprache, Technik, Gesellschaft, Essen & Alltag, Flaggen, Landkarten |
+| 🧮 Rechnen & Logik | 410 | Kopfrechnen, Prozent, Brüche, Gleichungen, Zahlenreihen, Logik, Textaufgaben, Potenzen & Wurzeln, Einheiten, Durchschnitt, Römische Zahlen, Teilbarkeit |
+| 📐 Geometrie & Raum | 370 | Fläche & Umfang, Winkel, Pythagoras, Körper, mentale Rotation, Spiegelbilder, Koordinaten, Maßstab, Symmetrie |
+| 🧠 Gedächtnis & Aufmerksamkeit | 370 | Zahlen merken (vor-/rückwärts), Farbfolgen, Wörter, Positionen, Stroop, „Finde das Andere“, Symbole zählen, N-Back |
+| ⚡ Reaktion & Tempo | 350 | Reaktionstest, Go/No-Go, Pfeil-Richtung (Flanker), schneller Vergleich, Schulte-Tabelle, Ziele treffen, Rechen-Sprint |
+| 🌍 Allgemeinwissen | 1000 | Mathematik, Physik, Chemie, Geografie, Hauptstädte, Flaggen, Landkarten, Astronomie, Biologie & Mensch, Technik, Erde & Klima, Geschichte, Kultur, Sport, Sprache, Alltag |
 
 Jede Aufgabe hat eine Stufe (leicht / mittel / schwer) und eine Erklärung, die nach dem Lösen angezeigt wird.
 
@@ -34,8 +34,12 @@ Jede Aufgabe hat eine Stufe (leicht / mittel / schwer) und eine Erklärung, die 
 
 - `www/index.html` – die ganze App (HTML/CSS/JavaScript)
 - `www/tasks.js` – alle Aufgaben, erzeugt von `tools/generate_tasks.py`
-- `tools/wissen/*.txt` – die Allgemeinwissensfragen (eine Zeile pro Frage: Stufe|Thema|Frage|richtig|falsch|falsch|falsch|Erklärung)
+- `tools/wissen/*.txt` – die Allgemeinwissensfragen (`v2_*.txt` = Erweiterung 2, `laender2.txt` = weitere Länder) (eine Zeile pro Frage: Stufe|Thema|Frage|richtig|falsch|falsch|falsch|Erklärung)
 - `www/flags/`, `www/worldmap.js` – Flaggen (flag-icons, MIT) und Weltkarte (@svg-maps/world, CC BY 4.0)
 - Capacitor macht daraus eine Android-App; `.github/workflows/build-apk.yml` baut die APK und veröffentlicht sie als Release.
 
 Aufgaben ändern oder erweitern: `tools/generate_tasks.py` anpassen und hochladen – der Build erzeugt die Aufgaben neu.
+
+## Aufgabennummern
+
+Die Aufgaben 1–1000 sind der Grundstock, ab 1001 folgt Erweiterung 2. Bestehende Nummern ändern sich nie, damit der gespeicherte Fortschritt erhalten bleibt.

@@ -1,0 +1,119 @@
+# Erweiterung 2 – Code|Name|Hauptstadt|Region|Flaggen-Stufe|Karten-Stufe|Hauptstadt-Stufe (0 = keine Frage)
+# Einträge mit gleichem Code wie in laender.txt überschreiben dort die Stufen (nur für die Erweiterung).
+de|Deutschland|Berlin|Europa|1|1|1
+gb|Vereinigtes Königreich|London|Europa|1|1|1
+us|USA|Washington, D.C.|Amerika|1|1|1
+cn|China|Peking|Asien|1|1|1
+ru|Russland|Moskau|Europa|2|1|1
+gr|Griechenland|Athen|Europa|1|2|1
+pt|Portugal|Lissabon|Europa|2|2|1
+nl|Niederlande|Amsterdam|Europa|1|0|1
+se|Schweden|Stockholm|Europa|1|2|1
+ie|Irland|Dublin|Europa|2|2|1
+pl|Polen|Warschau|Europa|2|2|1
+dk|Dänemark|Kopenhagen|Europa|2|0|1
+be|Belgien|Brüssel|Europa|2|0|1
+cz|Tschechien|Prag|Europa|2|2|1
+hu|Ungarn|Budapest|Europa|3|2|1
+fi|Finnland|Helsinki|Europa|2|2|1
+in|Indien|Neu-Delhi|Asien|2|1|1
+mx|Mexiko|Mexiko-Stadt|Amerika|2|1|1
+ar|Argentinien|Buenos Aires|Amerika|2|1|1
+th|Thailand|Bangkok|Asien|3|2|1
+kr|Südkorea|Seoul|Asien|2|0|1
+ua|Ukraine|Kiew|Europa|2|1|2
+hr|Kroatien|Zagreb|Europa|2|0|2
+is|Island|Reykjavík|Europa|3|2|2
+ro|Rumänien|Bukarest|Europa|3|2|2
+pe|Peru|Lima|Amerika|3|2|2
+cl|Chile|Santiago de Chile|Amerika|3|2|2
+co|Kolumbien|Bogotá|Amerika|3|2|2
+ke|Kenia|Nairobi|Afrika|3|2|2
+sa|Saudi-Arabien|Riad|Asien|3|2|2
+ir|Iran|Teheran|Asien|3|2|2
+ma|Marokko|Rabat|Afrika|3|2|2
+ph|Philippinen|Manila|Asien|3|3|2
+ng|Nigeria|Abuja|Afrika|3|2|3
+jm|Jamaika|Kingston|Amerika|3|0|3
+mn|Mongolei|Ulaanbaatar|Asien|3|2|3
+kz|Kasachstan|Astana|Asien|3|2|3
+dz|Algerien|Algier|Afrika|3|2|2
+ly|Libyen|Tripolis|Afrika|3|2|2
+et|Äthiopien|Addis Abeba|Afrika|3|2|2
+ve|Venezuela|Caracas|Amerika|3|2|2
+pk|Pakistan|Islamabad|Asien|3|2|2
+lu|Luxemburg|Luxemburg|Europa|2|0|0
+sk|Slowakei|Bratislava|Europa|3|3|2
+si|Slowenien|Ljubljana|Europa|3|3|3
+rs|Serbien|Belgrad|Europa|3|3|2
+ba|Bosnien und Herzegowina|Sarajevo|Europa|3|3|3
+me|Montenegro|Podgorica|Europa|3|0|3
+al|Albanien|Tirana|Europa|3|3|3
+mk|Nordmazedonien|Skopje|Europa|3|3|3
+bg|Bulgarien|Sofia|Europa|3|3|2
+md|Moldau|Chișinău|Europa|3|3|3
+by|Belarus|Minsk|Europa|3|3|2
+lt|Litauen|Vilnius|Europa|3|3|3
+lv|Lettland|Riga|Europa|3|3|2
+ee|Estland|Tallinn|Europa|3|3|2
+mt|Malta|Valletta|Europa|3|0|3
+cy|Zypern|Nikosia|Europa|3|0|3
+li|Liechtenstein|Vaduz|Europa|3|0|3
+ge|Georgien|Tiflis|Asien|3|3|3
+am|Armenien|Jerewan|Asien|3|3|3
+az|Aserbaidschan|Baku|Asien|3|3|3
+iq|Irak|Bagdad|Asien|3|3|2
+sy|Syrien|Damaskus|Asien|3|3|2
+jo|Jordanien|Amman|Asien|3|3|3
+lb|Libanon|Beirut|Asien|3|0|2
+ae|Vereinigte Arabische Emirate|Abu Dhabi|Asien|3|0|3
+qa|Katar|Doha|Asien|3|0|3
+om|Oman|Maskat|Asien|3|3|3
+ye|Jemen|Sanaa|Asien|3|3|3
+af|Afghanistan|Kabul|Asien|3|3|2
+bd|Bangladesch|Dhaka|Asien|3|3|3
+np|Nepal|Kathmandu|Asien|3|3|2
+lk|Sri Lanka||Asien|3|3|0
+kh|Kambodscha|Phnom Penh|Asien|3|3|3
+la|Laos|Vientiane|Asien|3|3|3
+my|Malaysia|Kuala Lumpur|Asien|3|3|2
+sg|Singapur|Singapur|Asien|2|0|0
+kp|Nordkorea|Pjöngjang|Asien|3|3|2
+uz|Usbekistan|Taschkent|Asien|3|3|3
+tm|Turkmenistan|Aschgabat|Asien|3|3|3
+kg|Kirgisistan|Bischkek|Asien|3|3|3
+tj|Tadschikistan|Duschanbe|Asien|3|3|3
+tn|Tunesien|Tunis|Afrika|3|3|2
+sd|Sudan|Khartum|Afrika|3|3|3
+so|Somalia|Mogadischu|Afrika|3|3|3
+tz|Tansania|Dodoma|Afrika|3|3|3
+ug|Uganda|Kampala|Afrika|3|3|3
+rw|Ruanda|Kigali|Afrika|3|0|3
+cd|Demokratische Republik Kongo|Kinshasa|Afrika|3|2|2
+ao|Angola|Luanda|Afrika|3|3|3
+zm|Sambia|Lusaka|Afrika|3|3|3
+zw|Simbabwe|Harare|Afrika|3|3|3
+mz|Mosambik|Maputo|Afrika|3|3|3
+mg|Madagaskar|Antananarivo|Afrika|3|2|3
+na|Namibia|Windhoek|Afrika|3|3|2
+bw|Botswana|Gaborone|Afrika|3|3|3
+gh|Ghana|Accra|Afrika|3|3|2
+sn|Senegal|Dakar|Afrika|3|3|2
+ml|Mali|Bamako|Afrika|3|3|3
+ne|Niger|Niamey|Afrika|3|3|3
+td|Tschad|N’Djamena|Afrika|3|3|3
+cm|Kamerun|Yaoundé|Afrika|3|3|3
+ci|Elfenbeinküste||Afrika|3|3|0
+cu|Kuba|Havanna|Amerika|2|3|2
+ec|Ecuador|Quito|Amerika|3|3|2
+py|Paraguay|Asunción|Amerika|3|3|3
+uy|Uruguay|Montevideo|Amerika|3|3|2
+gt|Guatemala|Guatemala-Stadt|Amerika|3|3|3
+hn|Honduras|Tegucigalpa|Amerika|3|3|3
+ni|Nicaragua|Managua|Amerika|3|3|3
+cr|Costa Rica|San José|Amerika|3|0|3
+pa|Panama|Panama-Stadt|Amerika|3|0|2
+do|Dominikanische Republik|Santo Domingo|Amerika|3|0|3
+ht|Haiti|Port-au-Prince|Amerika|3|0|3
+pg|Papua-Neuguinea|Port Moresby|Ozeanien|3|3|3
+fj|Fidschi|Suva|Ozeanien|3|0|3

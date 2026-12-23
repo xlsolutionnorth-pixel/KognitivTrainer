@@ -1,0 +1,91 @@
+# Erweiterung 2 – Format: Stufe|Thema|Frage|richtige Antwort|falsch 1|falsch 2|falsch 3|Erklärung
+1|Astronomie|Welcher Planet ist der Erde am ähnlichsten in Größe?|Venus|Mars|Merkur|Jupiter|Venus ist fast genauso groß wie die Erde, aber extrem heiß.
+1|Astronomie|Wie lange dauert eine Drehung der Erde um sich selbst ungefähr?|24 Stunden|365 Tage|12 Stunden|30 Tage|Diese Drehung erzeugt Tag und Nacht.
+1|Astronomie|Wie heißt ein Gesteinsbrocken, der aus dem All auf die Erde fällt?|Meteorit|Komet|Satellit|Planet|Leuchtet er beim Eintritt in die Atmosphäre auf, nennt man die Leuchtspur Sternschnuppe (Meteor).
+1|Astronomie|Wie heißt der äußerste Planet unseres Sonnensystems?|Neptun|Uranus|Pluto|Saturn|Pluto gilt seit 2006 als Zwergplanet.
+1|Astronomie|Was passiert bei einer Sonnenfinsternis?|Der Mond schiebt sich vor die Sonne|Die Erde schiebt sich vor den Mond|Die Sonne geht aus|Eine Wolke verdeckt die Sonne|Bei einer Mondfinsternis steht dagegen die Erde zwischen Sonne und Mond.
+1|Astronomie|Wie heißt die Raumfahrtbehörde der USA?|NASA|ESA|DLR|NOAA|Die ESA ist die Europäische Weltraumorganisation, das DLR das Deutsche Zentrum für Luft- und Raumfahrt.
+1|Astronomie|Wie lange braucht der Mond ungefähr für einen Umlauf um die Erde?|Etwa ein Monat|Ein Tag|Ein Jahr|Eine Woche|Rund 27,3 Tage; von Vollmond zu Vollmond sind es etwa 29,5 Tage.
+1|Astronomie|Welcher Planet ist der zweitgrößte im Sonnensystem?|Saturn|Jupiter|Uranus|Erde|Saturn hat eine so geringe Dichte, dass er in einer riesigen Badewanne schwimmen würde.
+2|Astronomie|Wie heißt die Phase, in der man den Mond gar nicht sieht?|Neumond|Vollmond|Halbmond|Sichelmond|Bei Neumond steht der Mond zwischen Erde und Sonne.
+2|Astronomie|Warum gibt es auf der Erde Jahreszeiten?|Weil die Erdachse geneigt ist|Weil sich der Abstand zur Sonne stark ändert|Weil die Sonne mal heller ist|Weil der Mond die Wärme blockiert|Die Achse ist etwa 23,4° geneigt; im Sommer trifft das Sonnenlicht steiler auf.
+2|Astronomie|Wie heißen die Gesteinsbrocken zwischen Mars und Jupiter?|Asteroidengürtel|Kuipergürtel|Oortsche Wolke|Van-Allen-Gürtel|Der größte Körper darin ist der Zwergplanet Ceres.
+2|Astronomie|Welcher Planet hat den größten Wirbelsturm, den „Großen Roten Fleck“?|Jupiter|Saturn|Neptun|Mars|Der Sturm ist größer als die Erde und seit Jahrhunderten beobachtet.
+2|Astronomie|Wie heißt der höchste bekannte Vulkan im Sonnensystem?|Olympus Mons (Mars)|Mauna Kea (Erde)|Maxwell Montes (Venus)|Ätna (Erde)|Olympus Mons ist rund 22 km hoch.
+2|Astronomie|In welchem Jahr flog Sputnik 1, der erste künstliche Satellit?|1957|1961|1969|1949|Die Sowjetunion startete ihn am 4. Oktober 1957.
+2|Astronomie|Wie heißt die Theorie zur Entstehung des Universums?|Urknall|Steady State|Big Crunch|Kreationstheorie|Der Urknall fand vor etwa 13,8 Milliarden Jahren statt.
+2|Astronomie|Wie alt ist die Erde ungefähr?|4,5 Milliarden Jahre|450 Millionen Jahre|13,8 Milliarden Jahre|10.000 Jahre|Das Universum ist etwa 13,8 Milliarden Jahre alt.
+2|Astronomie|Welcher deutsche Astronom fand die Gesetze der Planetenbewegung (Ellipsenbahnen)?|Johannes Kepler|Nikolaus Kopernikus|Galileo Galilei|Tycho Brahe|Kopernikus war Pole und stellte die Sonne ins Zentrum.
+3|Astronomie|Was ist eine Supernova?|Die Explosion eines massereichen Sterns|Die Geburt eines Planeten|Ein besonders heller Komet|Ein neu entdeckter Mond|Übrig bleibt oft ein Neutronenstern oder ein Schwarzes Loch.
+3|Astronomie|Wie heißt der nächste Stern nach der Sonne?|Proxima Centauri|Sirius|Polarstern|Wega|Er ist rund 4,2 Lichtjahre entfernt.
+3|Astronomie|Was ist eine Astronomische Einheit (AE)?|Mittlerer Abstand Erde–Sonne|Abstand Erde–Mond|Durchmesser der Milchstraße|Ein Lichtjahr|1 AE ≈ 149,6 Millionen km.
+3|Astronomie|In welche Art von Stern verwandelt sich die Sonne gegen Ende ihres Lebens?|Roter Riese, dann Weißer Zwerg|Schwarzes Loch|Neutronenstern|Supernova|Für eine Supernova ist die Sonne nicht massereich genug.
+3|Astronomie|Wer beobachtete 1610 als Erster die vier großen Jupitermonde?|Galileo Galilei|Johannes Kepler|Isaac Newton|Edwin Hubble|Io, Europa, Ganymed und Kallisto heißen deshalb Galileische Monde.
+3|Astronomie|Was entdeckte Edwin Hubble in den 1920er-Jahren?|Dass sich das Universum ausdehnt|Den Planeten Neptun|Schwarze Löcher|Die Ringe des Saturns|Galaxien entfernen sich umso schneller, je weiter sie weg sind.
+3|Astronomie|Welche Raumsonde ist das am weitesten von der Erde entfernte menschengemachte Objekt?|Voyager 1|Pioneer 10|New Horizons|Cassini|Voyager 1 startete 1977 und hat den interstellaren Raum erreicht.
+3|Astronomie|Welcher Mond im Sonnensystem hat aktive Vulkane?|Io (Jupiter)|Titan (Saturn)|Phobos (Mars)|Triton (Neptun)|Gezeitenkräfte des Jupiters heizen sein Inneres auf.
+1|Biologie & Mensch|Wie viele Sinne nennt man traditionell beim Menschen?|5|3|4|7|Sehen, Hören, Riechen, Schmecken, Tasten – dazu kommen u. a. Gleichgewichts- und Temperatursinn.
+1|Biologie & Mensch|Welches Organ ist für das Denken zuständig?|Gehirn|Herz|Leber|Magen|Das Gehirn eines Erwachsenen wiegt etwa 1,3–1,4 kg.
+1|Biologie & Mensch|Was brauchen Pflanzen außer Wasser und CO₂ für die Fotosynthese?|Licht|Dunkelheit|Salz|Zucker|Mit Lichtenergie bauen sie Zucker auf.
+1|Biologie & Mensch|Wie heißt das Gas, das Pflanzen bei der Fotosynthese abgeben?|Sauerstoff|Kohlendioxid|Stickstoff|Methan|Fast der gesamte Sauerstoff der Luft stammt aus der Fotosynthese.
+1|Biologie & Mensch|Wie heißt das Pigment, das Pflanzen grün färbt?|Chlorophyll|Melanin|Hämoglobin|Karotin|Melanin färbt Haut und Haare, Karotin macht Karotten orange.
+1|Biologie & Mensch|Wie viele Liter Luft atmet ein Erwachsener in Ruhe pro Atemzug etwa ein?|Etwa 0,5 Liter|Etwa 5 Liter|Etwa 0,05 Liter|Etwa 2 Liter|Das nennt man Atemzugvolumen.
+1|Biologie & Mensch|Welches Tier ist ein Reptil?|Eidechse|Frosch|Salamander|Delfin|Frosch und Salamander sind Amphibien, der Delfin ist ein Säugetier.
+1|Biologie & Mensch|Woraus bestehen alle Lebewesen?|Aus Zellen|Aus Kristallen|Aus Metall|Aus Kunststoff|Die Zelle ist die kleinste Einheit des Lebens.
+2|Biologie & Mensch|Wie viele Liter Blut pumpt das Herz in Ruhe pro Minute ungefähr?|Etwa 5 Liter|Etwa 0,5 Liter|Etwa 50 Liter|Etwa 1 Liter|Das Herzminutenvolumen entspricht etwa der gesamten Blutmenge.
+2|Biologie & Mensch|Welche Zellen bekämpfen Krankheitserreger im Blut?|Weiße Blutkörperchen|Rote Blutkörperchen|Blutplättchen|Nervenzellen|Blutplättchen sind für die Blutgerinnung zuständig.
+2|Biologie & Mensch|Wie heißt der Prozess, bei dem Zellen Energie aus Zucker und Sauerstoff gewinnen?|Zellatmung|Fotosynthese|Osmose|Gärung mit Licht|Dabei entstehen Kohlendioxid und Wasser.
+2|Biologie & Mensch|Wie viele Wirbel hat die menschliche Halswirbelsäule?|7|5|12|24|Auch eine Giraffe hat nur 7 Halswirbel – sie sind nur viel länger.
+2|Biologie & Mensch|Was ist ein Enzym?|Ein Eiweiß, das chemische Reaktionen im Körper beschleunigt|Ein Vitamin|Ein Hormon aus der Schilddrüse|Ein Krankheitserreger|Zum Beispiel spaltet Amylase im Speichel Stärke.
+2|Biologie & Mensch|Wie nennt man den Austausch von Wasser durch eine halbdurchlässige Membran?|Osmose|Diffusion durch Luft|Fotosynthese|Mitose|Deshalb platzen Kirschen nach starkem Regen.
+2|Biologie & Mensch|Wie heißt die Zellteilung, bei der zwei identische Tochterzellen entstehen?|Mitose|Meiose|Osmose|Mutation|Die Meiose bildet Keimzellen mit halbem Chromosomensatz.
+2|Biologie & Mensch|Was misst der Blutdruck-Wert „120 zu 80“?|Druck beim Herzschlag und in der Entspannungsphase|Puls und Atmung|Blutzucker und Fett|Temperatur und Puls|Systolisch 120 mmHg, diastolisch 80 mmHg.
+2|Biologie & Mensch|In welchem Organ wird Galle gebildet?|Leber|Gallenblase|Bauchspeicheldrüse|Magen|Die Gallenblase speichert die Galle nur.
+3|Biologie & Mensch|Wie viele Basen hat die DNA?|4|2|20|64|Adenin, Thymin, Guanin und Cytosin.
+3|Biologie & Mensch|Wie viele verschiedene Aminosäuren bauen die Proteine des Menschen im Wesentlichen auf?|20|4|64|100|Aus ihnen entstehen durch unterschiedliche Reihenfolge unzählige Proteine.
+3|Biologie & Mensch|Wie heißen die Nervenzellen?|Neuronen|Nephronen|Erythrozyten|Leukozyten|Erythrozyten sind rote, Leukozyten weiße Blutkörperchen, Nephrone Filtereinheiten der Niere.
+3|Biologie & Mensch|Welcher Teil der Zelle enthält bei Pflanzen das Chlorophyll?|Chloroplasten|Mitochondrien|Zellkern|Vakuole|Dort findet die Fotosynthese statt.
+3|Biologie & Mensch|Wie heißt die Basenpaarung in der DNA?|Adenin–Thymin und Guanin–Cytosin|Adenin–Guanin und Thymin–Cytosin|Adenin–Cytosin und Guanin–Thymin|Jede Base mit jeder|Die passenden Basen bilden die „Sprossen“ der Doppelhelix.
+3|Biologie & Mensch|Was bedeutet „CRISPR/Cas9“?|Eine Methode zum gezielten Verändern von Erbgut|Ein Impfstoff|Ein Antibiotikum|Ein Bluttest|Emmanuelle Charpentier und Jennifer Doudna erhielten dafür 2020 den Chemie-Nobelpreis.
+3|Biologie & Mensch|Wie heißt das Molekül, das als „Energiewährung“ der Zelle gilt?|ATP|DNA|RNA|Glukagon|Adenosintriphosphat liefert Energie für fast alle Zellvorgänge.
+3|Biologie & Mensch|Welches Hormon erhöht in Stresssituationen schnell Puls und Blutdruck?|Adrenalin|Insulin|Melatonin|Östrogen|Melatonin steuert dagegen den Schlaf-wach-Rhythmus.
+1|Technik|Wofür steht „PC“?|Personal Computer|Private Center|Power Control|Public Computer|IBM brachte 1981 den „IBM PC“ heraus.
+1|Technik|Was speichert eine Festplatte oder SSD?|Daten|Strom|Wärme|Licht|SSDs haben keine beweglichen Teile und sind schneller als klassische Festplatten.
+1|Technik|Wie heißt das Gerät, das Wechselstrom in eine andere Spannung umwandelt?|Transformator|Generator|Akku|Lautsprecher|Ein Ladegerät enthält oft einen kleinen Transformator oder ein Schaltnetzteil.
+1|Technik|Welche Energiequelle nutzt eine Solarzelle?|Sonnenlicht|Wind|Wasser|Erdöl|Sie wandelt Licht direkt in elektrischen Strom um (Photovoltaik).
+1|Technik|Wofür steht „WLAN“?|Wireless Local Area Network|World Line Access Network|Wide LAN|Wired Local Area Network|Drahtloses lokales Netzwerk.
+1|Technik|Was ist ein Browser?|Ein Programm zum Anzeigen von Webseiten|Ein Virenschutz|Ein Speicherchip|Eine Tastatur|Beispiele: Firefox, Chrome, Safari, Edge.
+1|Technik|Welche Einheit gibt die Größe von Dateien an?|Byte|Hertz|Watt|Pixel|1 Kilobyte, 1 Megabyte, 1 Gigabyte …
+1|Technik|Was ist ein Pixel?|Ein Bildpunkt|Ein Speicherbaustein|Ein Programmierfehler|Eine Tonfrequenz|Ein Full-HD-Bildschirm hat 1920 × 1080 Pixel.
+2|Technik|Wofür steht „CPU“?|Central Processing Unit|Computer Power Unit|Central Program Utility|Core Personal Unit|Der Hauptprozessor führt die Befehle eines Programms aus.
+2|Technik|Was ist RAM?|Arbeitsspeicher|Dauerhafter Datenspeicher|Grafikkarte|Netzteil|Beim Ausschalten verliert der Arbeitsspeicher seinen Inhalt.
+2|Technik|Wofür steht „QR“ in QR-Code?|Quick Response|Quality Rating|Quick Read|Query Result|Er wurde 1994 von der japanischen Firma Denso Wave entwickelt.
+2|Technik|Was ist ein Algorithmus?|Eine eindeutige Schritt-für-Schritt-Anleitung zur Lösung eines Problems|Ein Computervirus|Eine Programmiersprache|Ein Bauteil im Computer|Benannt nach dem persischen Mathematiker al-Chwarizmi.
+2|Technik|Wie viele Gigabyte sind ein Terabyte (dezimal)?|1000|100|10.000|10|Binär gerechnet wären es 1024 Gibibyte.
+2|Technik|Was macht ein Router?|Er verbindet Netzwerke und leitet Daten weiter|Er druckt Dokumente|Er speichert Fotos|Er kühlt den Computer|Zu Hause verbindet er das Heimnetz mit dem Internet.
+2|Technik|Was ist ein „Open Source“-Programm?|Ein Programm mit öffentlich einsehbarem Quellcode|Ein kostenpflichtiges Programm|Ein Programm ohne Internet|Ein Virus|Bekannte Beispiele sind Linux, Firefox und LibreOffice.
+2|Technik|Welche Technik nutzt ein Induktionsherd?|Ein wechselndes Magnetfeld erhitzt den Topfboden|Eine Gasflamme|Mikrowellen|Infrarotlampen|Deshalb braucht man Töpfe mit magnetischem Boden.
+2|Technik|Was erzeugt in einem Mikrowellenherd die Wärme?|Wassermoleküle werden durch Mikrowellen in Bewegung versetzt|Ein Heizdraht glüht|Eine kleine Flamme|Ultraschall|Die Mikrowellen haben meist eine Frequenz von etwa 2,45 GHz.
+3|Technik|Was ist die Aufgabe eines Transistors?|Elektrische Signale schalten oder verstärken|Licht erzeugen|Daten dauerhaft speichern|Wärme abführen|Moderne Prozessoren enthalten Milliarden Transistoren.
+3|Technik|Welches Prinzip nutzt eine Wärmepumpe?|Sie holt Wärme aus der Umgebung und bringt sie auf höhere Temperatur|Sie verbrennt Gas besonders sparsam|Sie speichert Sonnenstrahlen in Steinen|Sie erzeugt Wärme durch Reibung|Sie arbeitet wie ein Kühlschrank „rückwärts“.
+3|Technik|Wofür steht „HTML“?|Hypertext Markup Language|High Text Machine Language|Hyper Transfer Media Link|Home Tool Markup Language|HTML beschreibt den Aufbau von Webseiten.
+3|Technik|Was beschreibt der Wirkungsgrad einer Maschine?|Das Verhältnis von nutzbarer zu zugeführter Energie|Die Höchstgeschwindigkeit|Das Gewicht pro Leistung|Die Lebensdauer|Ein Elektromotor erreicht oft über 90 %, ein Verbrennungsmotor deutlich weniger.
+3|Technik|Welches Verfahren nutzt GPS, um die Position zu bestimmen?|Laufzeitmessung von Satellitensignalen|Messung des Erdmagnetfelds|Radar von Bodenstationen|Messung der Luftdruckhöhe|Aus mindestens vier Satelliten berechnet der Empfänger Ort und Zeit.
+3|Technik|Was ist ein Kondensator?|Ein Bauteil, das elektrische Ladung speichert|Ein Bauteil, das Strom erzeugt|Ein Lichtsensor|Ein Magnet|Seine Kapazität wird in Farad gemessen.
+3|Technik|Was versteht man unter „künstlicher Intelligenz“?|Computersysteme, die Aufgaben lösen, die sonst menschliches Denken erfordern|Besonders schnelle Taschenrechner|Roboter mit Gefühlen|Programme ohne Strom|Dazu gehören etwa Bild- und Spracherkennung.
+3|Technik|Welche Firma entwickelte das Betriebssystem Android ursprünglich?|Android Inc. (später von Google gekauft)|Apple|Microsoft|Samsung|Google kaufte das Unternehmen 2005.
+1|Erde & Klima|Welches Gas verstärkt den Treibhauseffekt besonders?|Kohlendioxid|Sauerstoff|Stickstoff|Argon|Auch Methan und Wasserdampf sind Treibhausgase.
+1|Erde & Klima|Wie heißt die flüssige Gesteinsschmelze im Erdinneren?|Magma|Lava|Basalt|Granit|Tritt sie an der Oberfläche aus, heißt sie Lava.
+1|Erde & Klima|Wie heißt der innerste Teil der Erde?|Erdkern|Erdmantel|Erdkruste|Atmosphäre|Der innere Kern ist fest und rund 5000 °C heiß.
+1|Erde & Klima|Wie heißt die Lufthülle der Erde?|Atmosphäre|Hydrosphäre|Lithosphäre|Biosphäre|Hydrosphäre = Wasser, Lithosphäre = Gesteinshülle.
+1|Erde & Klima|Wie nennt man einen tropischen Wirbelsturm im Atlantik?|Hurrikan|Taifun|Tornado|Monsun|Im Westpazifik heißt er Taifun, im Indischen Ozean Zyklon.
+2|Erde & Klima|Wie heißen die großen Platten, aus denen die Erdkruste besteht?|Kontinentalplatten (tektonische Platten)|Gesteinsdecken|Erdschollen-Ringe|Magmaschichten|Ihre Bewegung verursacht Erdbeben und Gebirgsbildung.
+2|Erde & Klima|Wer stellte 1912 die Theorie der Kontinentalverschiebung auf?|Alfred Wegener|Alexander von Humboldt|Charles Darwin|Carl Friedrich Gauß|Er erkannte, dass Afrika und Südamerika wie Puzzleteile zusammenpassen.
+2|Erde & Klima|Wie hieß der Urkontinent, in dem alle Landmassen vereint waren?|Pangaea|Atlantis|Gondwana-Nord|Laurasia-Süd|Pangaea zerbrach vor etwa 200 Millionen Jahren.
+2|Erde & Klima|In welcher Schicht der Atmosphäre spielt sich das Wetter ab?|Troposphäre|Stratosphäre|Mesosphäre|Thermosphäre|Die Ozonschicht liegt in der Stratosphäre.
+2|Erde & Klima|Was ist der Golfstrom?|Eine warme Meeresströmung im Atlantik|Ein Wind in der Wüste|Ein Fluss in den USA|Ein Gletscher|Er sorgt für das milde Klima in West- und Nordeuropa.
+3|Erde & Klima|Wie heißt die Wetterlage, die alle paar Jahre den Pazifik ungewöhnlich erwärmt?|El Niño|La Niña|Monsun|Föhn|La Niña ist das kühlere Gegenstück.
+3|Erde & Klima|Was ist Föhn?|Ein warmer, trockener Fallwind an der Leeseite von Gebirgen|Ein kalter Wind vom Meer|Ein Gewittersturm|Morgennebel im Tal|Typisch am Alpennordrand.
+3|Erde & Klima|Welche Gesteinsart entsteht aus erstarrtem Magma?|Magmatisches Gestein|Sedimentgestein|Metamorphes Gestein|Kalkstein|Beispiele: Granit, Basalt.
+3|Erde & Klima|Wie heißt die Grenzfläche zwischen Erdkruste und Erdmantel?|Mohorovičić-Diskontinuität|Gutenberg-Grenze|Äquatorlinie|Ozonschicht|Kurz „Moho“; die Gutenberg-Grenze trennt Mantel und Kern.
+3|Erde & Klima|Wie viel Prozent der Erdoberfläche sind ungefähr mit Wasser bedeckt?|Etwa 71 %|Etwa 50 %|Etwa 90 %|Etwa 30 %|Davon sind nur rund 2,5 % Süßwasser.
