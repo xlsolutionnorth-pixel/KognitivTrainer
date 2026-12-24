@@ -1,6 +1,6 @@
 # KognitivTrainer
 
-Android-App mit **2500 Aufgaben** zum Trainieren von Kopf und Reaktion – komplett offline, alle Ergebnisse bleiben auf dem Handy.
+Android-App mit **3000 Aufgaben** zum Trainieren von Kopf und Reaktion – komplett offline, alle Ergebnisse bleiben auf dem Handy.
 
 ## Download
 
@@ -14,10 +14,10 @@ Auf dem Handy öffnen, herunterladen und installieren (beim ersten Mal „Instal
 
 | Bereich | Anzahl | Aufgaben |
 |---|---|---|
-| 🧮 Rechnen & Logik | 410 | Kopfrechnen, Prozent, Brüche, Gleichungen, Zahlenreihen, Logik, Textaufgaben, Potenzen & Wurzeln, Einheiten, Durchschnitt, Römische Zahlen, Teilbarkeit |
-| 📐 Geometrie & Raum | 370 | Fläche & Umfang, Winkel, Pythagoras, Körper, mentale Rotation, Spiegelbilder, Koordinaten, Maßstab, Symmetrie |
-| 🧠 Gedächtnis & Aufmerksamkeit | 370 | Zahlen merken (vor-/rückwärts), Farbfolgen, Wörter, Positionen, Stroop, „Finde das Andere“, Symbole zählen, N-Back |
-| ⚡ Reaktion & Tempo | 350 | Reaktionstest, Go/No-Go, Pfeil-Richtung (Flanker), schneller Vergleich, Schulte-Tabelle, Ziele treffen, Rechen-Sprint |
+| 🧮 Rechnen & Logik | 500 | Kopfrechnen, Prozent, Brüche, Gleichungen, Zahlenreihen, Logik, Textaufgaben, Potenzen & Wurzeln, Einheiten, Durchschnitt, Römische Zahlen, Teilbarkeit |
+| 📐 Geometrie & Raum | 500 | Fläche & Umfang, Winkel, Pythagoras, Körper, mentale Rotation, Spiegelbilder, Koordinaten, Maßstab, Symmetrie |
+| 🧠 Gedächtnis & Aufmerksamkeit | 500 | Zahlen merken (vor-/rückwärts), Farbfolgen, Wörter, Positionen, Stroop, „Finde das Andere“, Symbole zählen, N-Back |
+| ⚡ Reaktion & Tempo | 500 | Reaktionstest, Go/No-Go, Pfeil-Richtung (Flanker), schneller Vergleich, Schulte-Tabelle, Ziele treffen, Rechen-Sprint |
 | 🌍 Allgemeinwissen | 1000 | Mathematik, Physik, Chemie, Geografie, Hauptstädte, Flaggen, Landkarten, Astronomie, Biologie & Mensch, Technik, Erde & Klima, Geschichte, Kultur, Sport, Sprache, Alltag |
 
 Jede Aufgabe hat eine Stufe (leicht / mittel / schwer) und eine Erklärung, die nach dem Lösen angezeigt wird.
@@ -42,4 +42,4 @@ Aufgaben ändern oder erweitern: `tools/generate_tasks.py` anpassen und hochlade
 
 ## Aufgabennummern
 
-Die Aufgaben 1–1000 sind der Grundstock, ab 1001 folgt Erweiterung 2. Bestehende Nummern ändern sich nie, damit der gespeicherte Fortschritt erhalten bleibt.
+Intern sind die Aufgaben 1–1000 der Grundstock, ab 1001 folgt Erweiterung 2, ab 2501 Erweiterung 3. Diese internen Nummern ändern sich nie, damit der gespeicherte Fortschritt erhalten bleibt. In der App wird pro Bereich fortlaufend von 1 bis 500 (bzw. 1000) gezählt.

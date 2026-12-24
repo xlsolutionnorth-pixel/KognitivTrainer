@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Erzeugt www/tasks.js mit 2500 Aufgaben (IDs 1–1000 Grundstock, ab 1001 Erweiterung 2) für den KognitivTrainer.
+"""Erzeugt www/tasks.js mit 3000 Aufgaben (IDs 1–1000 Grundstock, ab 1001 Erweiterung 2, ab 2501 Erweiterung 3) für den KognitivTrainer.
 
 Aufruf:  python3 tools/generate_tasks.py
 Der Zufall ist fest eingestellt (seed), daher entstehen bei jedem Aufruf dieselben Aufgaben.
@@ -1506,6 +1506,124 @@ def erweiterung_v2():
     wissen_tasks2()
 
 
+
+# ===========================================================================
+# ERWEITERUNG 3 (ab ID 2501): füllt die 4 Trainingsbereiche auf je 500 Aufgaben auf
+# ===========================================================================
+
+def memory_tasks3():
+    T3 = "v3"
+    for i in range(20):
+        L = 5 + i * 6 // 20
+        add_inter(M, "span", 1 if L <= 5 else (2 if L <= 7 else 3), "Zahlen merken",
+                  f"Merke dir die {L} Ziffern und tippe sie danach in derselben Reihenfolge ein.",
+                  {"len": L, "ms": 900 - (i % 5) * 60, "rev": False, T3: i},
+                  "Trainiert das Arbeitsgedächtnis. Tipp: Ziffern in Gruppen bündeln (z. B. 3-3).")
+    for i in range(10):
+        L = 4 + i * 5 // 10
+        add_inter(M, "span", 2 if L <= 5 else 3, "Zahlen rückwärts",
+                  f"Merke dir die {L} Ziffern und tippe sie danach RÜCKWÄRTS ein.",
+                  {"len": L, "ms": 950 - (i % 4) * 70, "rev": True, T3: i},
+                  "Rückwärts wiedergeben verlangt, die Ziffern im Kopf umzusortieren.")
+    for i in range(15):
+        L = 4 + i * 7 // 15
+        add_inter(M, "simon", 1 if L <= 4 else (2 if L <= 7 else 3), "Farbfolge",
+                  f"Schau dir an, in welcher Reihenfolge die Felder aufleuchten ({L} Schritte), und tippe sie nach.",
+                  {"len": L, "ms": 650 - (i % 5) * 35, T3: i},
+                  "Visuell-räumliches Gedächtnis. Tipp: Die Folge innerlich mitsprechen.")
+    for i in range(15):
+        L = 6 + i * 7 // 15
+        words = R.sample(WOERTER, L + 5)
+        add_inter(M, "words", 1 if L <= 6 else (2 if L <= 9 else 3), "Wörter merken",
+                  f"Merke dir {L} Wörter. Danach musst du sie unter anderen Wörtern wiedererkennen.",
+                  {"words": words[:L], "distract": words[L:], "ms": 1400 - (i % 5) * 60},
+                  "Tipp: Verknüpfe die Wörter zu einer Geschichte – Bilder im Kopf bleiben besser hängen.")
+    for i in range(15):
+        g = 3 if i < 4 else (4 if i < 9 else (5 if i < 13 else 6))
+        k = {3: 4, 4: 5 + i % 3, 5: 7 + i % 3, 6: 9 + i % 3}[g]
+        add_inter(M, "grid", {3: 1, 4: 2, 5: 3, 6: 3}[g], "Positionen merken",
+                  f"Merke dir, welche {k} Felder kurz aufleuchten, und tippe sie danach an.",
+                  {"size": g, "k": k, "ms": 1500 - (i % 4) * 90, T3: i},
+                  "Räumliches Arbeitsgedächtnis. Tipp: Sieh die leuchtenden Felder als Muster.")
+    for i in range(15):
+        trials = 12 + (i // 5) * 5
+        add_inter(M, "stroop", 1 + i // 5, "Stroop-Test",
+                  f"Tippe auf die FARBE, in der das Wort geschrieben ist – nicht auf das, was dort steht. {trials} Durchgänge.",
+                  {"trials": trials, "incong": round(0.5 + i * 0.02, 3), "limit": 2400 - i * 60, T3: i},
+                  "Der Stroop-Effekt: Lesen läuft automatisch ab. Du trainierst, automatische Reaktionen zu unterdrücken.")
+    SETS3 = [["Ä", "A"], ["R", "B"], ["Q", "G"], ["U", "V"], ["H", "N"], ["6", "8"], ["4", "9"], ["c", "e"], ["m", "n"], ["◒", "◓"]]
+    for i in range(10):
+        a, b = SETS3[i]
+        add_inter(M, "odd", 1 + i // 4, "Finde das Andere",
+                  "In dem Raster ist genau ein Zeichen anders. Finde es so schnell wie möglich.",
+                  {"size": 5 + i // 2, "a": a, "b": b, "rounds": 6},
+                  "Trainiert selektive Aufmerksamkeit und visuelle Suche. Tipp: Zeile für Zeile abtasten.")
+    SYM = ["★", "●", "▲", "■", "◆", "♥", "♣", "✿"]
+    for i in range(15):
+        add_inter(M, "count", 1 + i // 5, "Symbole zählen",
+                  "Zähle, wie oft das gesuchte Symbol im Feld vorkommt.",
+                  {"size": 6 + i // 3, "target": SYM[(i + 5) % len(SYM)], "kinds": 3 + i // 4, T3: i},
+                  "Konzentration und Genauigkeit. Tipp: Zeilenweise zählen und Zwischensummen merken.")
+    for i in range(15):
+        nb = 1 if i < 4 else (2 if i < 10 else 3)
+        add_inter(M, "nback", nb, f"{nb}-Back",
+                  f"Es erscheinen nacheinander Buchstaben. Tippe auf „Gleich“, wenn der Buchstabe derselbe ist wie {('der direkt davor' if nb == 1 else f'der {nb} Schritte davor')}.",
+                  {"n": nb, "trials": 18 + (i % 5) * 2 + nb * 2, "ms": 2100 - (i % 5) * 130, "rate": 0.3, T3: i},
+                  "N-Back trainiert das Arbeitsgedächtnis: die letzten Buchstaben ständig im Kopf behalten und aktualisieren.")
+
+
+def reaction_tasks3():
+    T3 = "v3"
+    for i in range(20):
+        add_inter(X, "react", 1 + i // 7, "Reaktionstest",
+                  "Warte, bis das Feld GRÜN wird, und tippe dann sofort. Nicht zu früh tippen!",
+                  {"trials": 4 + i // 4, "goal": 410 - i * 7, "min": 900 + (i % 4) * 150, "max": 3200 + (i % 5) * 300, T3: i},
+                  "Misst deine einfache Reaktionszeit. Typisch sind 200–300 ms.")
+    for i in range(25):
+        add_inter(X, "gonogo", 1 + i // 9, "Go / No-Go",
+                  "Tippe nur bei einem GRÜNEN Kreis. Bei einem ROTEN Kreis nicht tippen!",
+                  {"trials": 14 + i // 2, "nogo": round(0.28 + (i % 9) * 0.02, 3), "show": 1100 - i * 20, T3: i},
+                  "Trainiert Impulskontrolle: schnell reagieren, aber im richtigen Moment bremsen.")
+    for i in range(25):
+        add_inter(X, "arrows", 1 + i // 9, "Pfeil-Richtung",
+                  "Tippe auf die Seite, in die der MITTLERE Pfeil zeigt. Die anderen Pfeile ignorieren.",
+                  {"trials": 12 + i // 2, "incong": round(0.35 + (i % 9) * 0.04, 3), "limit": 2000 - i * 40, T3: i},
+                  "Flanker-Test: trainiert, störende Reize auszublenden.")
+    for i in range(20):
+        add_inter(X, "compare", 1 + i // 7, "Schneller Vergleich",
+                  "Welche Seite ist größer? Tippe so viele richtig wie möglich in 30 Sekunden.",
+                  {"secs": 30, "mode": "term" if i % 2 else "zahl", "range": 40 + i * 20, "goal": 14 + i // 3, T3: i},
+                  "Verarbeitungsgeschwindigkeit: schnell erfassen und entscheiden.")
+    for i in range(20):
+        g = 3 if i < 4 else (4 if i < 11 else (5 if i < 17 else 6))
+        add_inter(X, "schulte", {3: 1, 4: 2, 5: 3, 6: 3}[g], "Schulte-Tabelle",
+                  f"Tippe die Zahlen von 1 bis {g*g} der Reihe nach an – so schnell wie möglich.",
+                  {"size": g, "goal": {3: 12, 4: 26, 5: 46, 6: 72}[g] - (i % 4) * {3: 1, 4: 2, 5: 3, 6: 4}[g], T3: i},
+                  "Schulte-Tabellen trainieren peripheres Sehen und Suchgeschwindigkeit.")
+    for i in range(20):
+        add_inter(X, "targets", 1 + i // 7, "Ziele treffen",
+                  "Tippe die Kreise an, bevor sie verschwinden.",
+                  {"count": 12 + i // 2, "life": 1500 - i * 35, "size": 62 - i, T3: i},
+                  "Auge-Hand-Koordination und Reaktion.")
+    for i in range(20):
+        add_inter(X, "sprint", 1 + i // 7, "Rechen-Sprint",
+                  "Löse so viele Rechnungen wie möglich in 45 Sekunden.",
+                  {"secs": 45, "max": 15 + i * 4, "ops": ["+-", "+-×", "+-×÷"][i // 7], "goal": 10 + i // 2, T3: i},
+                  "Automatisiertes Kopfrechnen entlastet das Arbeitsgedächtnis.")
+
+
+def erweiterung_v3():
+    # Rechnen & Logik (+90 → 500)
+    kopfrechnen(15); prozent(8); brueche(6); gleichungen(8); zahlenreihen(12); logik(10); textaufgaben(8)
+    potenzen(6); einheiten(5); durchschnitt(5); roemisch(4); teilbarkeit(3)
+    # Geometrie & Raum (+130 → 500)
+    flaechen2(25); winkel2(20); pythagoras2(10); koerper(15); zylinder(10); rotation_tasks(25); spiegel_tasks(10)
+    koordinaten(10); massstab(5)
+    # Gedächtnis & Aufmerksamkeit (+130 → 500), Reaktion & Tempo (+150 → 500)
+    memory_tasks3()
+    reaction_tasks3()
+
+
 def main():
     kopfrechnen(); prozent(); brueche(); gleichungen(); zahlenreihen(); logik(); textaufgaben()
     flaechen(); winkel(); pythagoras(); koerper(); rotation_tasks(); spiegel_tasks(); koordinaten()
@@ -1535,6 +1653,24 @@ def main():
     TASKS[n1:] = new
     for i, t in enumerate(TASKS[n1:], n1 + 1):
         t["id"] = i
+    # Erweiterung 3: IDs ab 2501, alle Trainingsbereiche danach mit genau 500 Aufgaben
+    n2 = len(TASKS)
+    erweiterung_v3()
+    new = TASKS[n2:]
+    cats3 = {}
+    for t in new:
+        cats3[t["cat"]] = cats3.get(t["cat"], 0) + 1
+    print("Erweiterung 3:", cats3)
+    assert cats3 == {"rechnen": 90, "geometrie": 130, "gedaechtnis": 130, "reaktion": 150}, cats3
+    new.sort(key=lambda t: (order.index(t["cat"]), t["lvl"]))
+    TASKS[n2:] = new
+    for i, t in enumerate(TASKS[n2:], n2 + 1):
+        t["id"] = i
+    tot = {}
+    for t in TASKS:
+        tot[t["cat"]] = tot.get(t["cat"], 0) + 1
+    print("Gesamt je Bereich:", tot, len(TASKS))
+    assert tot == {"rechnen": 500, "geometrie": 500, "gedaechtnis": 500, "reaktion": 500, "wissen": 1000}, tot
     import re
     money = re.compile(r"(?<![\d,])(\d+),(\d)(?!\d)( ?€)")
     for t in TASKS:
